@@ -1,0 +1,22 @@
+[project]
+name = "signal-to-dose"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.7",
+    "jsonschema>=4.22",
+    "streamlit>=1.67.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-socket>=0.7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+# Fast tests must not touch the network; localhost stays allowed for future llama-server stubs.
+addopts = "-q --disable-socket --allow-unix-socket --allow-hosts=127.0.0.1,::1"
+markers = ["ruling(n): validation sample for an official ruling"]
+
+[tool.uv]
+package = false

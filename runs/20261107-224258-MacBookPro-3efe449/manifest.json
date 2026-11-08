@@ -1,0 +1,114 @@
+{
+ "run_id": "20261107-224258-MacBookPro-3efe449",
+ "split": "test",
+ "scored": false,
+ "stage": "merge_predictions (MR 21)",
+ "code_config": {
+  "commit": "3efe449",
+  "dirty": true,
+  "prompt_sha256": "ff2592e5a51f14cc5029412158f945a90e345c5f87996cfbd8cbd46be91862df",
+  "chunk_prompt_sha256": "4734fc84adcf5cf7e297b115e22253579a62620489c34ef0a4e14999b78bef55",
+  "model_sha256": "8aa8cc74656137174a1988d993b00828e65a86fd68773412b632a75aa1373248",
+  "config_sha256": "0c535614a69c635b445bde21d91e4f02f4558190e16e57799da1148f8c4aa554",
+  "rulings": {
+   "RULING_1": true,
+   "RULING_10": true,
+   "RULING_2": true,
+   "RULING_3": true,
+   "RULING_4": true,
+   "RULING_5": true,
+   "RULING_6": true,
+   "RULING_7": true,
+   "RULING_8": true,
+   "RULING_9": true
+  },
+  "backend": "llama",
+  "items_sha256": "278bcbc9b5311bdf3003452df709d7e2da68b6ac147cfad7c61fc9ea531fa922",
+  "decoding": {
+   "temperature": 0,
+   "seed": 0,
+   "max_tokens": 768
+  }
+ },
+ "model_runtime": {
+  "id": "smollm3-3b",
+  "repo": "ggml-org/SmolLM3-3B-GGUF",
+  "revision": "4965cb60b150737b68a0408c36aeefb65078f894",
+  "file": "SmolLM3-Q8_0.gguf",
+  "sha256": "8aa8cc74656137174a1988d993b00828e65a86fd68773412b632a75aa1373248",
+  "quant": "Q8_0",
+  "llama_cpp_commit": "cd959bae9",
+  "chat_template": "embedded GGUF jinja template (sha256 prefix b9b66f04c64fbb86); llama-server --jinja --reasoning off -c 8192"
+ },
+ "data_scoring": {
+  "items_file": "data/official/data/test_inputs.jsonl",
+  "items_sha256": "caf1776c60da7df55637d108903f8b0191743dc1cfce0ee0493f137156417a43",
+  "split_manifest_sha256": "dd2b6cdabdb29bc84c60c61feba17e6d7b3c54e1446395bc71cac0e428eb2f35",
+  "scorer_sha256": "f9ceb58e41ecacde4670546e83072a00050997cbbcd8a62a19a96c485887a7e9",
+  "text_coverage": "n/a (not scored)",
+  "predictions_file": "outputs/predictions/test/20261107-224258-MacBookPro-3efe449.jsonl",
+  "predictions_sha256": "c071ebf06b16796eac9b5028a2f0470926cff152b86de4ede7fc827fa8356672",
+  "n_items": 240,
+  "n_failures": 2
+ },
+ "time_cost": {
+  "throughput_kind": "single_machine",
+  "by_host": {
+   "MacBookPro": [
+    {
+     "shard": "outputs/scratch/mr21_final/shard_m1max",
+     "items_done": 240,
+     "total_s": 1213.166,
+     "long_items": 0,
+     "retried_items": 6,
+     "failed_items": 2,
+     "model_calls": 249,
+     "items_per_hour": 712.2,
+     "long_share": 0.0
+    }
+   ]
+  },
+  "note": "multi-machine shard throughput and single-machine final runs are recorded separately; never add one kind to the other"
+ },
+ "merge": {
+  "shards": [
+   {
+    "work_dir": "outputs/scratch/mr21_final/shard_m1max",
+    "out": "outputs/scratch/mr21_final/shard_m1max.jsonl",
+    "predictions_sha256": "c071ebf06b16796eac9b5028a2f0470926cff152b86de4ede7fc827fa8356672",
+    "n_items": 240,
+    "hosts": [
+     "MacBookPro"
+    ]
+   }
+  ],
+  "plan": {
+   "workload": "scoring-test",
+   "items_file": "data/rehydrated/test_inputs.full.jsonl",
+   "items_sha256": "278bcbc9b5311bdf3003452df709d7e2da68b6ac147cfad7c61fc9ea531fa922",
+   "n_items": 240,
+   "start": "2026-11-07T22:14",
+   "hosts": {
+    "MacBookPro": {
+     "items": 240,
+     "items_per_hour": 982.2,
+     "rate_source": "--rate (sustained-load test)",
+     "estimated_hours": 0.244,
+     "estimated_finish": "2026-11-07T22:29",
+     "ids_file": "MacBookPro.ids"
+    }
+   },
+   "estimated_hours": 0.244,
+   "basis": "allocation by measured items/hour (MR 11 throughput.json or sustained-load --rate); hosts without a measured rate get no items; overhead (merge, checks, retries) not included"
+  },
+  "ids_equal_expected": true,
+  "validation_problems": [],
+  "fallback_ids": [
+   "NW-0050",
+   "PM-0015"
+  ],
+  "fallback_ratio": 0.0083,
+  "fallback_max_ratio": 0.02,
+  "submittable": true
+ }
+}

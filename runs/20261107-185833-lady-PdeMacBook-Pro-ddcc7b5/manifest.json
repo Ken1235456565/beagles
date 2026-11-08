@@ -1,0 +1,135 @@
+{
+ "run_id": "20261107-185833-lady-PdeMacBook-Pro-ddcc7b5",
+ "split": "test",
+ "scored": false,
+ "stage": "merge_predictions (MR 21)",
+ "code_config": {
+  "commit": "ddcc7b5",
+  "dirty": true,
+  "prompt_sha256": "6f71b6153219bf7628679dc25eba7d619aa3d72f6f216d55ee276535f7aea050",
+  "chunk_prompt_sha256": "4734fc84adcf5cf7e297b115e22253579a62620489c34ef0a4e14999b78bef55",
+  "model_sha256": "8aa8cc74656137174a1988d993b00828e65a86fd68773412b632a75aa1373248",
+  "config_sha256": "1d3466942d0b0ba5c1a31a5b8ad708af567a19498cb2148402e0dc5020ed351a",
+  "rulings": {
+   "RULING_1": true,
+   "RULING_10": true,
+   "RULING_2": true,
+   "RULING_3": true,
+   "RULING_4": true,
+   "RULING_5": true,
+   "RULING_6": true,
+   "RULING_7": true,
+   "RULING_8": true,
+   "RULING_9": true
+  },
+  "backend": "llama",
+  "items_sha256": "278bcbc9b5311bdf3003452df709d7e2da68b6ac147cfad7c61fc9ea531fa922",
+  "decoding": {
+   "temperature": 0,
+   "seed": 0,
+   "max_tokens": 768
+  }
+ },
+ "model_runtime": {
+  "id": "smollm3-3b",
+  "repo": "ggml-org/SmolLM3-3B-GGUF",
+  "revision": "4965cb60b150737b68a0408c36aeefb65078f894",
+  "file": "SmolLM3-Q8_0.gguf",
+  "sha256": "8aa8cc74656137174a1988d993b00828e65a86fd68773412b632a75aa1373248",
+  "quant": "Q8_0",
+  "llama_cpp_commit": "cd959bae9",
+  "chat_template": "embedded GGUF jinja template (sha256 prefix b9b66f04c64fbb86); llama-server --jinja --reasoning off -c 8192"
+ },
+ "data_scoring": {
+  "items_file": "data/official/data/test_inputs.jsonl",
+  "items_sha256": "caf1776c60da7df55637d108903f8b0191743dc1cfce0ee0493f137156417a43",
+  "split_manifest_sha256": "dd2b6cdabdb29bc84c60c61feba17e6d7b3c54e1446395bc71cac0e428eb2f35",
+  "scorer_sha256": "f9ceb58e41ecacde4670546e83072a00050997cbbcd8a62a19a96c485887a7e9",
+  "text_coverage": "n/a (not scored)",
+  "predictions_file": "outputs/predictions/test/20261107-185833-lady-PdeMacBook-Pro-ddcc7b5.jsonl",
+  "predictions_sha256": "edd2580b2ca050be2ca63befe7d1ecc8c3d2807a2aaecba1de788dfac04e4bba",
+  "n_items": 240,
+  "n_failures": 3
+ },
+ "time_cost": {
+  "throughput_kind": "single_machine",
+  "by_host": {
+   "lady-PdeMacBook-Pro": [
+    {
+     "shard": "outputs/scratch/mr21_a",
+     "items_done": 120,
+     "total_s": 335.994,
+     "long_items": 0,
+     "retried_items": 2,
+     "failed_items": 2,
+     "model_calls": 124,
+     "items_per_hour": 1285.7,
+     "long_share": 0.0
+    },
+    {
+     "shard": "outputs/scratch/mr21_b",
+     "items_done": 120,
+     "total_s": 457.957,
+     "long_items": 0,
+     "retried_items": 1,
+     "failed_items": 1,
+     "model_calls": 122,
+     "items_per_hour": 943.3,
+     "long_share": 0.0
+    }
+   ]
+  },
+  "note": "multi-machine shard throughput and single-machine final runs are recorded separately; never add one kind to the other"
+ },
+ "merge": {
+  "shards": [
+   {
+    "work_dir": "outputs/scratch/mr21_a",
+    "out": "outputs/predictions/shards/scoring-test-a.jsonl",
+    "predictions_sha256": "77d6028f2218b696877b4b2be3e1329b0c496602adc2824f63841a0cad39e1fc",
+    "n_items": 120,
+    "hosts": [
+     "lady-PdeMacBook-Pro"
+    ]
+   },
+   {
+    "work_dir": "outputs/scratch/mr21_b",
+    "out": "outputs/predictions/shards/scoring-test-b.jsonl",
+    "predictions_sha256": "3756a97d11be481977583177174ab407bb23d14ead8e8552567a2f3650a99b50",
+    "n_items": 120,
+    "hosts": [
+     "lady-PdeMacBook-Pro"
+    ]
+   }
+  ],
+  "plan": {
+   "workload": "scoring-test",
+   "items_file": "data/rehydrated/test_inputs.full.jsonl",
+   "items_sha256": "278bcbc9b5311bdf3003452df709d7e2da68b6ac147cfad7c61fc9ea531fa922",
+   "n_items": 240,
+   "start": "2026-11-07T19:00",
+   "hosts": {
+    "lady-PdeMacBook-Pro": {
+     "items": 240,
+     "items_per_hour": 1207.9,
+     "rate_source": "throughput.json ../../hackathon_package.worktrees/MR12/outputs/scratch/mr12_dev_work/throughput.json",
+     "estimated_hours": 0.199,
+     "estimated_finish": "2026-11-07T19:11",
+     "ids_file": "lady-PdeMacBook-Pro.ids"
+    }
+   },
+   "estimated_hours": 0.199,
+   "basis": "allocation by measured items/hour (MR 11 throughput.json or sustained-load --rate); hosts without a measured rate get no items; overhead (merge, checks, retries) not included"
+  },
+  "ids_equal_expected": true,
+  "validation_problems": [],
+  "fallback_ids": [
+   "FDA-0008",
+   "FDA-0060",
+   "PM-0030"
+  ],
+  "fallback_ratio": 0.0125,
+  "fallback_max_ratio": 0.02,
+  "submittable": true
+ }
+}

@@ -1,0 +1,42 @@
+# CI layer 3 (docs/agent/CI.md): live model on the dev subset, self-hosted MacBook runner only.
+# Never add a pull_request trigger: PR code must not run on the MacBook.
+# Runner .env must set S2D_REHYDRATED_DIR; llama-server must already be up (make serve MODEL=...).
+name: live-eval
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: live-eval
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    runs-on: [self-hosted, macOS, dev-model]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: link local rehydrated text
+        run: |
+          if [ -z "${S2D_REHYDRATED_DIR:-}" ] || [ ! -f "$S2D_REHYDRATED_DIR/dev_subset.full.jsonl" ]; then
+            echo "set S2D_REHYDRATED_DIR in the runner .env (local rehydrated dev text)"; exit 2
+          fi
+          ln -sfn "$S2D_REHYDRATED_DIR" data/rehydrated
+
+      - name: Install dependencies (uv.lock)
+        run: uv sync --frozen
+
+      - name: live dev run + score gate
+        run: make live-check
+
+      - name: upload live run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-eval-run
+          path: outputs/scratch/live-check/run
+          if-no-files-found: ignore

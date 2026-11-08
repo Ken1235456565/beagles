@@ -1,0 +1,34 @@
+{
+ "all": {
+  "n_items": 39,
+  "n_predicted": 39,
+  "signal_accuracy": 0.7949,
+  "signal_macro_f1": 0.578,
+  "actionable_f1": 0.5625,
+  "aspect_f1": 0.3478,
+  "polarity_qwk": 0.5873,
+  "polarity_exact": 0.375,
+  "speaker_accuracy": 1.0,
+  "span_f1": 0.4411,
+  "n_aspects_gold": 37,
+  "n_aspects_matched": 8,
+  "citation_validity": 1.0,
+  "composite": 0.6452
+ },
+ "human_reviewed_only": {
+  "n_items": 10,
+  "n_predicted": 10,
+  "signal_accuracy": 0.6,
+  "signal_macro_f1": 0.5694,
+  "actionable_f1": 0.6,
+  "aspect_f1": 0.2,
+  "polarity_qwk": null,
+  "polarity_exact": 0.0,
+  "speaker_accuracy": 1.0,
+  "span_f1": 0.125,
+  "n_aspects_gold": 9,
+  "n_aspects_matched": 1,
+  "citation_validity": 1.0,
+  "composite": 0.4992
+ }
+}

@@ -1,0 +1,290 @@
+{
+  "batch_count": 9,
+  "mr_count": 24,
+  "mrs": [
+    {
+      "id": 1,
+      "batch": 1,
+      "owner": "A",
+      "title": "Record blocking decisions",
+      "branch": "codex/Signal-to-Dose-MR01",
+      "depends_on": [],
+      "optional": false
+    },
+    {
+      "id": 2,
+      "batch": 2,
+      "owner": "C",
+      "title": "Verify local package versions, counts and IDs",
+      "branch": "codex/Signal-to-Dose-MR02",
+      "depends_on": [
+        1
+      ],
+      "optional": false
+    },
+    {
+      "id": 3,
+      "batch": 2,
+      "owner": "A",
+      "title": "Rehydrate missing PubMed abstracts with the package script",
+      "branch": "codex/Signal-to-Dose-MR03",
+      "depends_on": [
+        2
+      ],
+      "optional": false
+    },
+    {
+      "id": 4,
+      "batch": 2,
+      "owner": "A",
+      "title": "Pin candidate models and pass the llama.cpp load test",
+      "branch": "codex/Signal-to-Dose-MR04",
+      "depends_on": [
+        1
+      ],
+      "optional": false
+    },
+    {
+      "id": 5,
+      "batch": 3,
+      "owner": "A",
+      "title": "Ingest documents with sentence IDs and character offsets",
+      "branch": "codex/Signal-to-Dose-MR05",
+      "depends_on": [
+        3
+      ],
+      "optional": false
+    },
+    {
+      "id": 6,
+      "batch": 3,
+      "owner": "A",
+      "title": "Encode the official output schema and the submission writer",
+      "branch": "codex/Signal-to-Dose-MR06",
+      "depends_on": [
+        1
+      ],
+      "optional": false
+    },
+    {
+      "id": 7,
+      "batch": 3,
+      "owner": "C",
+      "title": "Validate citations against the original text",
+      "branch": "codex/Signal-to-Dose-MR07",
+      "depends_on": [
+        5,
+        6
+      ],
+      "optional": false
+    },
+    {
+      "id": 8,
+      "batch": 3,
+      "owner": "C",
+      "title": "Freeze the dev/holdout split with near-duplicate groups",
+      "branch": "codex/Signal-to-Dose-MR08",
+      "depends_on": [
+        5,
+        7
+      ],
+      "optional": false
+    },
+    {
+      "id": 9,
+      "batch": 4,
+      "owner": "A",
+      "title": "Add per-item extraction through llama-server",
+      "branch": "codex/Signal-to-Dose-MR09",
+      "depends_on": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "optional": false
+    },
+    {
+      "id": 10,
+      "batch": 4,
+      "owner": "A",
+      "title": "Chunk long materials and merge by official output unit",
+      "branch": "codex/Signal-to-Dose-MR10",
+      "depends_on": [
+        9
+      ],
+      "optional": false
+    },
+    {
+      "id": 11,
+      "batch": 4,
+      "owner": "A",
+      "title": "Add the resumable batch runner and throughput log",
+      "branch": "codex/Signal-to-Dose-MR11",
+      "depends_on": [
+        9,
+        10
+      ],
+      "optional": false
+    },
+    {
+      "id": 12,
+      "batch": 4,
+      "owner": "A",
+      "title": "Add the dev-subset scoring stage and evaluation report",
+      "branch": "codex/Signal-to-Dose-MR12",
+      "depends_on": [
+        8,
+        11
+      ],
+      "optional": false
+    },
+    {
+      "id": 13,
+      "batch": 5,
+      "owner": "C",
+      "title": "Implement the ten rulings with ablation switches",
+      "branch": "codex/Signal-to-Dose-MR13",
+      "depends_on": [
+        12
+      ],
+      "optional": false
+    },
+    {
+      "id": 14,
+      "batch": 5,
+      "owner": "A",
+      "title": "Fix aspect recall, citation location and speaker attribution",
+      "branch": "codex/Signal-to-Dose-MR14",
+      "depends_on": [
+        12,
+        13
+      ],
+      "optional": false
+    },
+    {
+      "id": 15,
+      "batch": 5,
+      "owner": "A",
+      "title": "Select and pin the model in two stages",
+      "branch": "codex/Signal-to-Dose-MR15",
+      "depends_on": [
+        13,
+        14
+      ],
+      "optional": false
+    },
+    {
+      "id": 16,
+      "batch": 6,
+      "owner": "B",
+      "title": "Aggregate sentiment trends with attribution and time rules",
+      "branch": "codex/Signal-to-Dose-MR16",
+      "depends_on": [
+        11,
+        12
+      ],
+      "optional": false
+    },
+    {
+      "id": 17,
+      "batch": 6,
+      "owner": "B",
+      "title": "Generate insight cards bound to cited evidence",
+      "branch": "codex/Signal-to-Dose-MR17",
+      "depends_on": [
+        11,
+        12
+      ],
+      "optional": false
+    },
+    {
+      "id": 18,
+      "batch": 6,
+      "owner": "B",
+      "title": "Add the offline Streamlit evidence UI",
+      "branch": "codex/Signal-to-Dose-MR18",
+      "depends_on": [
+        16,
+        17
+      ],
+      "optional": false
+    },
+    {
+      "id": 19,
+      "batch": 7,
+      "owner": "A",
+      "title": "Compare fixed and BM25-retrieved few-shot examples",
+      "branch": "codex/Signal-to-Dose-MR19",
+      "depends_on": [
+        15
+      ],
+      "optional": true
+    },
+    {
+      "id": 20,
+      "batch": 7,
+      "owner": "A",
+      "title": "Add self-consistency voting behind a flag",
+      "branch": "codex/Signal-to-Dose-MR20",
+      "depends_on": [
+        19
+      ],
+      "optional": true
+    },
+    {
+      "id": 21,
+      "batch": 8,
+      "owner": "A",
+      "title": "Shard the final batch by measured throughput and verify the merge",
+      "branch": "codex/Signal-to-Dose-MR21",
+      "depends_on": [
+        11
+      ],
+      "optional": false
+    },
+    {
+      "id": 22,
+      "batch": 8,
+      "owner": "A",
+      "title": "Enforce network-off inference and record the evidence",
+      "branch": "codex/Signal-to-Dose-MR22",
+      "depends_on": [
+        15,
+        18
+      ],
+      "optional": false
+    },
+    {
+      "id": 23,
+      "batch": 8,
+      "owner": "A",
+      "title": "Package the run for host hardware reproduction",
+      "branch": "codex/Signal-to-Dose-MR23",
+      "depends_on": [
+        15,
+        22
+      ],
+      "optional": false
+    },
+    {
+      "id": 24,
+      "batch": 9,
+      "owner": "C",
+      "title": "Verify submission completeness, offline run and evidence",
+      "branch": "codex/Signal-to-Dose-MR24",
+      "depends_on": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23
+      ],
+      "optional": false
+    }
+  ]
+}

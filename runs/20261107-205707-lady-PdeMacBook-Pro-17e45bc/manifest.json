@@ -1,0 +1,61 @@
+{
+ "run_id": "20261107-205707-lady-PdeMacBook-Pro-17e45bc",
+ "split": "dev_subset",
+ "scored": true,
+ "stage": "score_dev (MR 12)",
+ "code_config": {
+  "commit": "17e45bc",
+  "dirty": true,
+  "prompt_sha256": "6f71b6153219bf7628679dc25eba7d619aa3d72f6f216d55ee276535f7aea050",
+  "config_sha256": "39836210b2a6e8a6a79dcdab6964d89470fbf4d716a453ed2f4f93221640dff0",
+  "rulings": {
+   "RULING_1": true,
+   "RULING_2": true,
+   "RULING_3": true,
+   "RULING_4": true,
+   "RULING_5": true,
+   "RULING_6": true,
+   "RULING_7": true,
+   "RULING_8": true,
+   "RULING_9": true,
+   "RULING_10": true
+  },
+  "decoding": {
+   "temperature": 0,
+   "seed": 0,
+   "max_tokens": 768
+  },
+  "backend": "llama"
+ },
+ "model_runtime": {
+  "id": "qwen2.5-3b-instruct",
+  "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+  "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+  "file": "qwen2.5-3b-instruct-q8_0.gguf",
+  "sha256": "6dcc22694c8654b045ec40bbe350212b88893fd9010e8474bae5b19a43578ba1",
+  "quant": "Q8_0",
+  "llama_cpp_commit": "cd959bae9",
+  "chat_template": "embedded GGUF template; llama-server --jinja -c 8192"
+ },
+ "data_scoring": {
+  "items_file": "outputs/scratch/mr15/20261107-205515/s1-qwen2.5-3b-instruct.items.jsonl",
+  "items_sha256": "eb1cf82f7c2a4b4e7a333c4da9650b164bde0e8d2648adf5123f4aaa757306d6",
+  "split_manifest_sha256": "dd2b6cdabdb29bc84c60c61feba17e6d7b3c54e1446395bc71cac0e428eb2f35",
+  "scorer_sha256": "f9ceb58e41ecacde4670546e83072a00050997cbbcd8a62a19a96c485887a7e9",
+  "text_coverage": "10/10 text (hash ok 10, mismatch 0, unverified 0, missing 0)",
+  "predictions_file": "outputs/scratch/mr15/20261107-205515/s1-qwen2.5-3b-instruct.jsonl",
+  "predictions_sha256": "55f61fa0c0c19bac96934bf3f34a4859bc5e037a5034643f1a3b58da62d4fa0b",
+  "n_failures": 0
+ },
+ "time_cost": {
+  "seconds_per_100_items": 291.7,
+  "cost_per_100_items_usd": "未计算",
+  "counted": {
+   "hardware": "lady-PdeMacBook-Pro (Apple M1 Max, Darwin)",
+   "time": "pipeline wall clock / items x 100",
+   "hourly_rate_usd": "未提供",
+   "excluded": "model download, setup, human review, idle time"
+  },
+  "host": "lady-PdeMacBook-Pro"
+ }
+}

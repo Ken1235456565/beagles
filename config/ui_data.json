@@ -1,0 +1,4 @@
+{
+  "items": "data/official/data/test_inputs.jsonl",
+  "predictions": "outputs/predictions/verified/20261108-verified-model-results.jsonl"
+}

@@ -1,0 +1,27 @@
+{
+ "about": "CI score gate (docs/agent/CI.md). composite_min is per text coverage; 22/39 is the GitHub runner without PubMed text and is NOT a score, only a regression line. MR 19: the BM25 few-shot pool depends on local text, so 22/39 has its own prompt hash (prompt_sha256_by_coverage).",
+ "config": "config/default.json",
+ "recording": "ci/replay/default.json",
+ "prompt_sha256": "ff2592e5a51f14cc5029412158f945a90e345c5f87996cfbd8cbd46be91862df",
+ "model_sha256": "8aa8cc74656137174a1988d993b00828e65a86fd68773412b632a75aa1373248",
+ "decoding": {
+  "temperature": 0,
+  "seed": 0,
+  "max_tokens": 768
+ },
+ "tolerance": 0.0005,
+ "max_failure_rate": 0.02,
+ "composite_min": {
+  "39/39 text": {
+   "value": 0.7128,
+   "source_run": "runs/20261107-213057-lady-PdeMacBook-Pro-fd8e651"
+  },
+  "22/39 text": {
+   "value": 0.7322,
+   "source_run": "replay of ci/replay/default.json without data/rehydrated (BM25 pool 22 items), MR 19 merge"
+  }
+ },
+ "prompt_sha256_by_coverage": {
+  "22/39 text": "6b357fe3cf0a76420cbd07855cc5948fa761cef3d5f9f828f509667113d3b700"
+ }
+}

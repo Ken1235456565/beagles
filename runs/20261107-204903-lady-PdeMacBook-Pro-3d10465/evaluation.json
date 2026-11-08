@@ -1,0 +1,505 @@
+{
+ "run_id": "20261107-204903-lady-PdeMacBook-Pro-3d10465",
+ "side": "dev",
+ "coverage": {
+  "n_items": 39,
+  "with_text": 39,
+  "checkable": 39,
+  "hash_match": 39,
+  "hash_mismatch_ids": [],
+  "unverified_ids": [],
+  "missing_ids": [],
+  "label": "39/39 text (hash ok 39, mismatch 0, unverified 0, missing 0)",
+  "policy": "text null -> score.py skips the citation check; hash mismatch -> passed as null (not treated as verified full text); scorer unchanged"
+ },
+ "composite_note": "composite 由 score.py 自身计算：signal_macro_f1、actionable_f1、aspect_f1、max(polarity_qwk, 0)、speaker_accuracy（null 按 0）、span_f1（null 按 0）六项，citation_validity 非 null 时作为第七项，取算术平均。本报告只抄录，不重算。citation_validity 为 null 表示无有正文的可核对引用，此时 composite 是六项平均，不与七项平均的成绩直接比较。",
+ "diagnostics": {
+  "label": "internal diagnostics; not official metrics",
+  "aspect": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 22,
+   "precision": 1.0,
+   "recall": 0.4054
+  },
+  "priority": {
+   "aspect_missed": 22,
+   "citation_location": 10,
+   "speaker_attribution": 0
+  },
+  "error_counts": {
+   "signal_macro_f1": 19,
+   "actionable_f1": 13,
+   "aspect_f1": 22,
+   "polarity_qwk": 7,
+   "speaker_accuracy": 0,
+   "span_f1": 10,
+   "citation_validity": 0
+  },
+  "errors": {
+   "signal_macro_f1": [
+    {
+     "item_id": "FDA-0032",
+     "gold": "none",
+     "pred": "regulatory"
+    },
+    {
+     "item_id": "NW-0008",
+     "gold": "efficacy",
+     "pred": "regulatory"
+    },
+    {
+     "item_id": "NW-0010",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "NW-0019",
+     "gold": "efficacy",
+     "pred": "competitor_move"
+    },
+    {
+     "item_id": "NW-0021",
+     "gold": "guideline",
+     "pred": "expert_opinion"
+    },
+    {
+     "item_id": "NW-0051",
+     "gold": "access_pricing",
+     "pred": "regulatory"
+    },
+    {
+     "item_id": "PM-0004",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0022",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0028",
+     "gold": "none",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0034",
+     "gold": "safety",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0039",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0050",
+     "gold": "safety",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0064",
+     "gold": "none",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0066",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0081",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0096",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0119",
+     "gold": "expert_opinion",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0123",
+     "gold": "efficacy",
+     "pred": "trial_update"
+    },
+    {
+     "item_id": "PM-0125",
+     "gold": "safety",
+     "pred": "expert_opinion"
+    }
+   ],
+   "actionable_f1": [
+    {
+     "item_id": "FDA-0032",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "NW-0010",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "NW-0019",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0004",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0029",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0034",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0039",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0064",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0066",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0081",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0089",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0096",
+     "gold": "no",
+     "pred": "yes"
+    },
+    {
+     "item_id": "PM-0119",
+     "gold": "no",
+     "pred": "yes"
+    }
+   ],
+   "aspect_f1": [
+    {
+     "item_id": "FDA-0047",
+     "aspect": "convenience",
+     "kind": "missed",
+     "gold_span": "may switch to an every 4-week dosing regimen"
+    },
+    {
+     "item_id": "NW-0007",
+     "aspect": "safety",
+     "kind": "missed",
+     "gold_span": "an effective, safe and convenient treatment"
+    },
+    {
+     "item_id": "NW-0007",
+     "aspect": "convenience",
+     "kind": "missed",
+     "gold_span": "an effective, safe and convenient treatment"
+    },
+    {
+     "item_id": "NW-0008",
+     "aspect": "efficacy",
+     "kind": "missed",
+     "gold_span": "statistically significant and clinically meaningful OS improvement over osimertinib"
+    },
+    {
+     "item_id": "NW-0019",
+     "aspect": "efficacy",
+     "kind": "missed",
+     "gold_span": "statistically significant and clinically meaningful OS benefit over the current standard therapy"
+    },
+    {
+     "item_id": "NW-0031",
+     "aspect": "efficacy",
+     "kind": "missed",
+     "gold_span": "unmatched overall survival benefit"
+    },
+    {
+     "item_id": "NW-0031",
+     "aspect": "safety",
+     "kind": "missed",
+     "gold_span": "significantly reduces administration-related reactions"
+    },
+    {
+     "item_id": "NW-0031",
+     "aspect": "convenience",
+     "kind": "missed",
+     "gold_span": "reduces administration time from hours to minutes"
+    },
+    {
+     "item_id": "NW-0051",
+     "aspect": "access_cost",
+     "kind": "missed",
+     "gold_span": "being granted an expanded Pharmaceutical Benefits Scheme (PBS) listing"
+    },
+    {
+     "item_id": "PM-0004",
+     "aspect": "evidence_quality",
+     "kind": "missed",
+     "gold_span": "retrospective cohort study"
+    },
+    {
+     "item_id": "PM-0022",
+     "aspect": "efficacy",
+     "kind": "missed",
+     "gold_span": "frontline ACP was superior to common RW treatments"
+    },
+    {
+     "item_id": "PM-0022",
+     "aspect": "evidence_quality",
+     "kind": "missed",
+     "gold_span": "retrospectively analyzed"
+    },
+    {
+     "item_id": "PM-0029",
+     "aspect": "safety",
+     "kind": "missed",
+     "gold_span": "⩾3AEs was highest in \"CT + AMI + LAZ,\""
+    },
+    {
+     "item_id": "PM-0029",
+     "aspect": "evidence_quality",
+     "kind": "missed",
+     "gold_span": "did not reach statistical significance, possibly due to immature data"
+    },
+    {
+     "item_id": "PM-0039",
+     "aspect": "efficacy",
+     "kind": "missed",
+     "gold_span": "identified several acquired resistance mechanisms to amivantamab"
+    },
+    {
+     "item_id": "PM-0050",
+     "aspect": "efficacy",
+     "kind": "missed",
+     "gold_span": "Amivantamab plus lazertinib significantly improved progression-free and overall survival versus osimertinib"
+    },
+    {
+     "item_id": "PM-0050",
+     "aspect": "safety",
+     "kind": "missed",
+     "gold_span": "reduced the incidence of DAEIs with amivantamab-lazertinib"
+    },
+    {
+     "item_id": "PM-0066",
+     "aspect": "efficacy",
+     "kind": "missed",
+     "gold_span": "Re-challenging with osimertinib rapidly improved symptoms"
+    },
+    {
+     "item_id": "PM-0081",
+     "aspect": "safety",
+     "kind": "missed",
+     "gold_span": "a manageable safety profile"
+    },
+    {
+     "item_id": "PM-0089",
+     "aspect": "safety",
+     "kind": "missed",
+     "gold_span": "manageable safety"
+    },
+    {
+     "item_id": "PM-0123",
+     "aspect": "evidence_quality",
+     "kind": "missed",
+     "gold_span": "high crossover rates prevented them demonstrating an overall survival benefit"
+    },
+    {
+     "item_id": "PM-0125",
+     "aspect": "safety",
+     "kind": "missed",
+     "gold_span": "bilateral conjunctival granulation tissue formation associated with amivantamab-lazertinib therapy"
+    }
+   ],
+   "polarity_qwk": [
+    {
+     "item_id": "NW-0007",
+     "aspect": "efficacy",
+     "gold": 1,
+     "pred": 2
+    },
+    {
+     "item_id": "PM-0029",
+     "aspect": "efficacy",
+     "gold": 1,
+     "pred": 2
+    },
+    {
+     "item_id": "PM-0034",
+     "aspect": "safety",
+     "gold": -1,
+     "pred": -2
+    },
+    {
+     "item_id": "PM-0081",
+     "aspect": "efficacy",
+     "gold": 1,
+     "pred": -1
+    },
+    {
+     "item_id": "PM-0089",
+     "aspect": "efficacy",
+     "gold": 2,
+     "pred": 1
+    },
+    {
+     "item_id": "PM-0096",
+     "aspect": "efficacy",
+     "gold": -1,
+     "pred": 1
+    },
+    {
+     "item_id": "PM-0123",
+     "aspect": "efficacy",
+     "gold": 2,
+     "pred": 1
+    }
+   ],
+   "speaker_accuracy": [],
+   "span_f1": [
+    {
+     "item_id": "FDA-0040",
+     "aspect": "safety",
+     "token_overlap": 0.111,
+     "gold_span": "Cardiac arrest",
+     "pred_span": "Cardiac arrest, Atrial fibrillation, Asthma, Diarrhoea, Skin discolouration, Abdominal discomfort, Staphylococcal infection, Electrolyte imbalance, Atrial fibrillation"
+    },
+    {
+     "item_id": "NW-0007",
+     "aspect": "efficacy",
+     "token_overlap": 0.0,
+     "gold_span": "TAGRISSO continues to demonstrate improved overall survival trend",
+     "pred_span": "New study results reinforce TAGRISSO® (osimertinib) as the backbone therapy for EGFR-mutated lung cancer across stages and settings"
+    },
+    {
+     "item_id": "NW-0010",
+     "aspect": "efficacy",
+     "token_overlap": 0.2,
+     "gold_span": "Adding Dato-DXd After Progression on Osimertinib Improves PFS",
+     "pred_span": "data from patients assigned to receive second-line therapy with osimertinib plus Dato-DXd"
+    },
+    {
+     "item_id": "PM-0004",
+     "aspect": "efficacy",
+     "token_overlap": 0.783,
+     "gold_span": "First-line osimertinib showed comparable OS to earlier-generation EGFR TKIs",
+     "pred_span": "CONCLUSION: First-line osimertinib showed comparable OS to earlier-generation EGFR TKIs for advanced EGFR-mutant NSCLC."
+    },
+    {
+     "item_id": "PM-0029",
+     "aspect": "efficacy",
+     "token_overlap": 0.133,
+     "gold_span": "the regimen of \"CT + AMI\" ranked the best",
+     "pred_span": "ranked second, third, and fourth, respectively"
+    },
+    {
+     "item_id": "PM-0034",
+     "aspect": "safety",
+     "token_overlap": 0.121,
+     "gold_span": "EPD is an exceptional and severe adverse event of amivantamab",
+     "pred_span": "severe erosive pustular dermatosis (EPD) affecting more than 50% of her scalp, forcing to cut short her hair to provide adequate local care."
+    },
+    {
+     "item_id": "PM-0081",
+     "aspect": "efficacy",
+     "token_overlap": 0.111,
+     "gold_span": "demonstrated PFS benefit over placebo",
+     "pred_span": "PFS hazard ratio 0.16; 95 % confidence interval (CI): 0.10-0.24; p < 0.001"
+    },
+    {
+     "item_id": "PM-0089",
+     "aspect": "efficacy",
+     "token_overlap": 0.05,
+     "gold_span": "amivantamab-treated patients had significantly improved PFS",
+     "pred_span": "showed durable response and manageable safety in the CHRYSALIS study patients with non-small cell lung cancer (NSCLC) harboring epidermal growth factor receptor (EGFR) exon 20 insertion mutations (ex20ins) who progressed on prior platinum-based chemotherapy."
+    },
+    {
+     "item_id": "PM-0096",
+     "aspect": "efficacy",
+     "token_overlap": 0.074,
+     "gold_span": "developed concurrent SCT and HER2 amplification during treatment with osimertinib",
+     "pred_span": "achieved clinically meaningful and radiographic response (Response Evaluation Criteria in Solid Tumors version 1.1) to trastuzumab deruxtecan."
+    },
+    {
+     "item_id": "PM-0123",
+     "aspect": "efficacy",
+     "token_overlap": 0.154,
+     "gold_span": "significantly improved progression-free survival",
+     "pred_span": "Presented at the 2026 World Conference on Lung Cancer, two phase III trials-PAPILLON and REZILIENT3-established amivantamab and zipalertinib combination therapies as effective first-line strategies for advanced NSCLC with EGFR exon 20 insertions, with significantly improved progression-free survival, although high crossover rates prevented them demonstrating an overall survival benefit."
+    }
+   ],
+   "citation_validity": []
+  }
+ },
+ "cost": {
+  "seconds_per_100_items": 0.0,
+  "cost_per_100_items_usd": "未计算",
+  "counted": {
+   "hardware": "lady-PdeMacBook-Pro (Apple M1 Max, Darwin)",
+   "time": "sum of per-item wall clock (throughput.json) / items x 100",
+   "hourly_rate_usd": "未提供",
+   "excluded": "model download, setup, human review, idle time"
+  }
+ },
+ "sources": {
+  "predictions_file": "outputs/scratch/mr14_head_default.jsonl",
+  "predictions_sha256": "888020ace2afbc2e4bef7d2022213e5a02d071fe42a13c20020ee85993477d44",
+  "gold_file": "data/dev_subset.jsonl",
+  "gold_sha256": "b3d54ab059c2d91f420055b6783725d048a2bfa76f6886f15063ef396bc00f23",
+  "items_file": "data/rehydrated/dev_subset.full.jsonl",
+  "items_sha256": "2d0e1494e922365bd81380f126abe5e40286cc6709c40272f4709d194eacc2c1",
+  "scoring_items_sha256": "e5644360e45a56fe20aeda3eb12109ea6fbe9bdd7624bab352aa2250cb2b5b11",
+  "scorer_sha256": "f9ceb58e41ecacde4670546e83072a00050997cbbcd8a62a19a96c485887a7e9",
+  "split_manifest_sha256": "dd2b6cdabdb29bc84c60c61feba17e6d7b3c54e1446395bc71cac0e428eb2f35",
+  "commit": "3d10465",
+  "work_dir": "outputs/scratch/mr14_head_default_work"
+ },
+ "format_failures": {
+  "n": 0,
+  "n_items": 39,
+  "rate": 0.0
+ },
+ "throughput": {
+  "by_host": {
+   "lady-PdeMacBook-Pro": {
+    "items_done": 39,
+    "total_s": 0.011,
+    "long_items": 0,
+    "retried_items": 0,
+    "failed_items": 0,
+    "model_calls": 39,
+    "items_per_hour": 12763636.4,
+    "long_share": 0.0
+   }
+  },
+  "this_invocation": {
+   "host": "lady-PdeMacBook-Pro",
+   "wall_s": 0.027
+  },
+  "basis": "per-item wall clock of the full flow (chunking, all attempts, validation); long = n_chunks > 1"
+ }
+}

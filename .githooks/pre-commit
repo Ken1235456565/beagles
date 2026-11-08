@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Runs the fast checks before every normal local commit. `--no-verify` skips this,
+# so /submit-check runs `make check` explicitly.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+make check

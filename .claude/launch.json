@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ui-test",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "--frozen", "streamlit", "run", "src/app/streamlit_app.py", "--server.address", "127.0.0.1", "--server.port", "8501", "--server.headless", "true", "--", "--items", "data/official/data/test_inputs.jsonl", "--predictions", "outputs/predictions/test/20261107-224258-MacBookPro-3efe449.jsonl"],
+      "port": 8501
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# PubMed abstracts cannot be redistributed: rehydrated text stays local
+data/rehydrated
+# model weights are fetched by scripts/prepare, never committed
+models/
+# per-machine Claude Code overrides (may hold absolute paths)
+.claude/settings.local.json
+tests/recordings/_new/
+outputs/scratch/
+# internal records hold rehydrated abstracts: local only
+outputs/internal/
+
+# Public distribution: authorized inputs and private auxiliary data must stay local.
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/official/
+data/dev_subset.jsonl
+tests/fixtures/
+tests/recordings/
+ci/replay/
+prompts/examples/
+outputs/review/
+*.internal.jsonl

@@ -1,0 +1,9 @@
+{
+ "seed": 20261107,
+ "n_dev_subset": 39,
+ "n_holdout": 21,
+ "dev_subset_ids_sha256": "bb19c5d0e012479d5d20e217e6b80ced0b2cd8942edb44175c72f62313a0d6d4",
+ "dev_subset_file_sha256": "b3d54ab059c2d91f420055b6783725d048a2bfa76f6886f15063ef396bc00f23",
+ "split_full_sha256": "571f092b5f58e1b189ff072471a519e8e0c0ae5b731082c7827c47b9715062f1",
+ "note": "Holdout IDs and labels live outside this workspace. Only the hash of the full split is recorded here."
+}

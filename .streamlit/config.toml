@@ -1,0 +1,20 @@
+[server]
+address = "127.0.0.1"
+headless = true
+runOnSave = true
+enableCORS = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#986440"
+backgroundColor = "#FBF8F2"
+secondaryBackgroundColor = "#F3EEE5"
+textColor = "#302B27"
+font = "sans serif"

@@ -1,0 +1,59 @@
+{
+  "_doc": "MR 04 candidate models; MR 15 marks exactly one entry final (must equal config/default.json model). quant_variants are comparison files only, never a run config. Pinned by exact HF revision and file sha256; weights live in models/ (gitignored). load_test.py starts llama-server with server_args. Fields required per entry are checked by tests/test_models_config.py.",
+  "llama_cpp": {"version": "0.9.0", "build": 12110, "commit": "cd959bae9", "source": "homebrew bottle llama.cpp 0.9.0 (arm64_tahoe)"},
+  "models": [
+    {
+      "id": "ministral-3-3b-instruct-2512",
+      "role": "primary",
+      "repo": "mistralai/Ministral-3-3B-Instruct-2512-GGUF",
+      "revision": "eb599d408350ea2bb60452cb86be7c7b2fc28227",
+      "file": "Ministral-3-3B-Instruct-2512-Q8_0.gguf",
+      "sha256": "8c2b72eb5861304fcfd5e82f1eddd6efa4115737f4239fd216a028a8852413ef",
+      "quant": "Q8_0",
+      "license": "apache-2.0",
+      "chat_template": {"source": "embedded GGUF template", "server_args": ["--jinja"], "notes": "text-only: the mmproj vision projector is not downloaded or loaded"},
+      "llama_cpp_commit": "cd959bae9"
+    },
+    {
+      "id": "granite-4.1-3b",
+      "role": "primary",
+      "repo": "unsloth/granite-4.1-3b-GGUF",
+      "revision": "5b88826e4b80789548180f8faab39c5cf68772c9",
+      "file": "granite-4.1-3b-Q8_0.gguf",
+      "sha256": "82adafd4fbac04468c905e6d259a1bf051819804ed2c055c2831f1ef786af5a9",
+      "quant": "Q8_0",
+      "license": "apache-2.0",
+      "chat_template": {"source": "embedded GGUF template (unsloth)", "server_args": ["--jinja"], "notes": "plan hypothesis: unsloth GGUF fixes the template, --jinja required, older llama.cpp defaults to ChatML; see docs/reports/load-test.md"},
+      "llama_cpp_commit": "cd959bae9"
+    },
+    {
+      "id": "qwen2.5-3b-instruct",
+      "role": "primary",
+      "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "file": "qwen2.5-3b-instruct-q8_0.gguf",
+      "sha256": "6dcc22694c8654b045ec40bbe350212b88893fd9010e8474bae5b19a43578ba1",
+      "quant": "Q8_0",
+      "license": "qwen-research",
+      "chat_template": {"source": "embedded GGUF template", "server_args": ["--jinja"], "notes": "Qwen Research License (HF card: license other) is not OSI open source"},
+      "llama_cpp_commit": "cd959bae9"
+    },
+    {
+      "id": "smollm3-3b",
+      "role": "alternate",
+      "final": true,
+      "selected_by": "MR 15 (docs/reports/model-selection.md): stage-2 composite 0.6628 on 39 dev items; Q8_0 over F16",
+      "repo": "ggml-org/SmolLM3-3B-GGUF",
+      "revision": "4965cb60b150737b68a0408c36aeefb65078f894",
+      "file": "SmolLM3-Q8_0.gguf",
+      "sha256": "8aa8cc74656137174a1988d993b00828e65a86fd68773412b632a75aa1373248",
+      "quant": "Q8_0",
+      "license": "apache-2.0",
+      "chat_template": {"source": "embedded GGUF template", "server_args": ["--jinja", "--reasoning", "off"], "notes": "hybrid reasoning model; non-reasoning mode for batch extraction (decisions: 推理模式单独实验)"},
+      "llama_cpp_commit": "cd959bae9"
+    }
+  ],
+  "quant_variants": [
+    {"id": "smollm3-3b-f16", "base": "smollm3-3b", "repo": "ggml-org/SmolLM3-3B-GGUF", "revision": "4965cb60b150737b68a0408c36aeefb65078f894", "file": "SmolLM3-f16.gguf", "sha256": "8e6ad54cf7426bd8318df06597357deef1bd758e27fbed2ed87ef39ed96e6f74", "quant": "F16", "license": "apache-2.0", "chat_template": {"source": "embedded GGUF template", "server_args": ["--jinja", "--reasoning", "off"], "notes": "MR 15 F16 comparison for the stage-2 winner only"}, "llama_cpp_commit": "cd959bae9"}
+  ]
+}

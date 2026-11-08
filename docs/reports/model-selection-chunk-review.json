@@ -1,0 +1,34 @@
+{
+ "model_id": "smollm3-3b",
+ "quant": "Q8_0",
+ "n_items_with_text": 2012,
+ "templated_system_tokens": 1601,
+ "ctx": 8192,
+ "max_tokens": 768,
+ "body_budget": 5823,
+ "threshold_tokens": 4096,
+ "n_over_threshold": 0,
+ "longest": [
+  [
+   "U-NW-00034",
+   2433
+  ],
+  [
+   "U-NW-00038",
+   2384
+  ],
+  [
+   "U-NW-00010",
+   2353
+  ],
+  [
+   "NW-0034",
+   2329
+  ],
+  [
+   "NW-0027",
+   2236
+  ]
+ ],
+ "threshold_fits_budget": true
+}
