@@ -1,0 +1,20 @@
+{
+  "frozen_at_utc": "2026-12-10T22:22:10.810368+00:00",
+  "n_sources": 30,
+  "n_questions": 60,
+  "split_counts": {
+    "dev": 24,
+    "test": 36
+  },
+  "files": {
+    "corpus.jsonl": "bc0d1b71e3f3f5511a624400b7a54ac0115c8b8ba53c1f389973ddfd2f2b5547",
+    "questions.jsonl": "bbb425c239f10133ab1519d7de0887dd51dc4e093fa1d97775ca6c34e1e33bde",
+    "license_receipts.json": "9b195c0db2f8a64706634daa2da255a48e25c4f83d8923039ba0d52923751fdd",
+    "question_specs.json": "6b63535259a28c3168ee956d04b58b932b5515a73e52063109bf128d6eb19238",
+    "duplicate_audit.json": "6a0b4442d4548221e8ff6d66fe38ca19975fdc6e1a95918b69aaa8f567877ffe"
+  },
+  "config_sha256": "584ccd5382a28cb4223369d304267f574fa91ec9e722fcd447a583fc191ce450",
+  "publication_scope": "CC BY article abstracts only; full XML cached locally, only licence notices/hashes published",
+  "text_transform": "JATS abstract itertext; collapse whitespace; preserve Unicode/case/punctuation; no corrections or synthetic body text",
+  "selection_limitations": "Convenience sample of 30 abstracts, including preclinical/clinical/economic/review evidence. Bibliographic identity/near duplicates grouped; no exhaustive underlying-cohort linkage audit. Questions/targets agent-authored, not clinician judgments."
+}

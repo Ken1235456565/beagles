@@ -1,0 +1,10 @@
+{
+  "id": "smollm3-3b",
+  "repo": "ggml-org/SmolLM3-3B-GGUF",
+  "revision": "4965cb60b150737b68a0408c36aeefb65078f894",
+  "file": "SmolLM3-Q8_0.gguf",
+  "sha256": "8aa8cc74656137174a1988d993b00828e65a86fd68773412b632a75aa1373248",
+  "quant": "Q8_0",
+  "llama_cpp_commit": "cd959bae9",
+  "chat_template": "embedded GGUF jinja template (sha256 prefix b9b66f04c64fbb86); llama-server --jinja --reasoning off -c 8192"
+}

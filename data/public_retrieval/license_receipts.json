@@ -1,0 +1,272 @@
+[
+  {
+    "source_id": "PMC12081244",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "d26b8dc62eac4716fbb75ff4882ed4d8b239e9f1c059d7bec61eb1d88d237eda",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\"><copyright-statement>Copyright © 2025 Zhang, Li, Liu, Li and Wang.</copyright-statement><copyright-year>2025</copyright-year><copyright-holder>Zhang, Li, Liu, Li and Wang</copyright-holder><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12081244/fullTextXML"
+  },
+  {
+    "source_id": "PMC10579096",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "698d37b35c2cf74c842a7fa922e6319c78af0609e429b0249635b9aa3e442a9f",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2023</copyright-statement><license><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10579096/fullTextXML"
+  },
+  {
+    "source_id": "PMC12406472",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "b2ab2b00540f5d869aa324c2bc4a7ca031a84122e8680ab6947757a49bc05990",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>Copyright: © 2025 Kim et al.</copyright-statement><license><license-p>This is an open access article distributed under the terms of the <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">Creative Commons Attribution License</ext-link> (CC BY 4.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12406472/fullTextXML"
+  },
+  {
+    "source_id": "PMC12282346",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "d178be7762bd10085540af29a718f2056da501fdba8f42ed48435e8cc89a9ba0",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025. Published by Oxford University Press.</copyright-statement><license><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">https://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted reuse, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12282346/fullTextXML"
+  },
+  {
+    "source_id": "PMC12592258",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "50e6f7c145d8810ee9d814af133e0a78870e5b66cec9bc1f6af7bdab91a8b07a",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025</copyright-statement><copyright-year>2025</copyright-year><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link ext-link-type=\"uri\" ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12592258/fullTextXML"
+  },
+  {
+    "source_id": "PMC12867136",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "3a0d1fa6a1a51aff0fc4d52e2f346db4a6f410889f0c1ff4028c7baf1306eff9",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025, Ghosh et al.</copyright-statement><copyright-year>2025</copyright-year><copyright-holder>Ghosh et al.</copyright-holder><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit <ext-link ns1:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12867136/fullTextXML"
+  },
+  {
+    "source_id": "PMC12830379",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "f5050b435b0609d5e729185d212f013fe575bec72263e320b7791e84e6e76b17",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025</copyright-statement><copyright-year>2025</copyright-year><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link ext-link-type=\"uri\" ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12830379/fullTextXML"
+  },
+  {
+    "source_id": "PMC12093106",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "defdc7a6c1648e6b7200aad07899bec172150c508a56531d8839e8aee3df508f",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 The Author(s). <italic>Thoracic Cancer</italic> published by John Wiley &amp; Sons Australia, Ltd.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12093106/fullTextXML"
+  },
+  {
+    "source_id": "PMC12441534",
+    "status": "PASS",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "d11bb580173a1b4e9e08fd4b87e799ecc9f4fd89e9b54216b42226491f6962b9",
+    "permissions_xml": "<permissions><copyright-statement>© 2025 The Authors</copyright-statement><license><license-p>This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12441534/fullTextXML"
+  },
+  {
+    "source_id": "PMC12649290",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "d1d78b2703e072b1898b81e4130208cbd9309fbc4d328fb2a6f0441584613e90",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement content-type=\"article-copyright\">© 2025 The Author(s). <italic toggle=\"yes\">The Journal of Clinical Pharmacology</italic> published by Wiley Periodicals LLC on behalf of American College of Clinical Pharmacology.</copyright-statement><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type=\"uri\" ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12649290/fullTextXML"
+  },
+  {
+    "source_id": "PMC12583557",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "7f446e94471c00f7aaeee48b680e1c1a75f12e67015c4d2108600a1d725b063d",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025</copyright-statement><copyright-year>2025</copyright-year><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link ext-link-type=\"uri\" ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12583557/fullTextXML"
+  },
+  {
+    "source_id": "PMC12680480",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "e8d9f15bc3f1e2b39e2dab8cd8903b15ac3b2dd312209cbb25b1813f6d9e76b2",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 The Author(s). <italic>Cancer Reports</italic> published by Wiley Periodicals LLC.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12680480/fullTextXML"
+  },
+  {
+    "source_id": "PMC12583488",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "a8375f9eed7bec1fe7791b4800e125b4b5e7937a83899b08d130bd6edca6afed",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025</copyright-statement><license><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link>. Creative Commons Public Domain Dedication waiver <ext-link ns0:href=\"https://creativecommons.org/publicdomain/zero/1.0/\" ext-link-type=\"uri\">http://creativecommons.org/publicdomain/zero/1.0/</ext-link> applies to the data associated with this article, unless otherwise stated in a credit line to the data, but does not extend to the graphical or creative elements of illustrations, charts, or figures. This waiver removes legal barriers to the re-use and mining of research data. According to standard scholarly practice, it is recommended to provide appropriate citation and attribution whenever technically possible.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12583488/fullTextXML"
+  },
+  {
+    "source_id": "PMC12758605",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "ee64798c8490f27fdac7ca16b60db6b47c05827ac24d740985b6f8d045d293dd",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><license><license-p>This is an open access article under the CC BY license (<ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12758605/fullTextXML"
+  },
+  {
+    "source_id": "PMC12782254",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "e2e14b72bfe7780adfed661ee1057054b92aa9961278636260350b0748b1a130",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 The Author(s). <italic>The Kaohsiung Journal of Medical Sciences</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of Kaohsiung Medical University.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12782254/fullTextXML"
+  },
+  {
+    "source_id": "PMC12559404",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "b6bb5e5c009d68cd4280100da439a49353b8f2f2e3c1be4b972e47d0a44604ed",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025</copyright-statement><copyright-year>2025</copyright-year><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link ext-link-type=\"uri\" ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12559404/fullTextXML"
+  },
+  {
+    "source_id": "PMC12723275",
+    "status": "PASS",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "6e6dd8ad85d88e9865c60ea5a370aa33f5e95e5a7c1a6c4ed47b5b30180e6b51",
+    "permissions_xml": "<permissions><copyright-statement>© 2025 The Author(s)</copyright-statement><license><license-p>This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12723275/fullTextXML"
+  },
+  {
+    "source_id": "PMC12838157",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "b995a90527d3677afbe6dc7626d0aebe67e5f0d154c161113f3f912ee6ba9dba",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 by the authors.</copyright-statement><copyright-year>2025</copyright-year><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the <ext-link ext-link-type=\"uri\" ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution (CC BY) license</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12838157/fullTextXML"
+  },
+  {
+    "source_id": "PMC12638203",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "dfc88974cb936953a53ff322bced5b402146d3670705d64fc61c4600cf4ceda1",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 The Author(s). <italic>Cancer Medicine</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12638203/fullTextXML"
+  },
+  {
+    "source_id": "PMC12713175",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "33199fae5902db9592e80033ac652c3e4045242885f745359ff5151adbd257dc",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025.</copyright-statement><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>© The Author(s) 2025. <bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License (<uri ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</uri>), which permits unrestricted use, sharing, adaptation, distribution and reproduction in any medium or format, for any purpose, even commercially, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12713175/fullTextXML"
+  },
+  {
+    "source_id": "PMC12605980",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "b43433a0c1d9c53a25219d5b159526bb50823bb888d2dd019367f5b87c78d500",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 The Author(s). <italic>Cancer Medicine</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12605980/fullTextXML"
+  },
+  {
+    "source_id": "PMC12213426",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/",
+    "license_version": "Not specified in original CC BY notice; no version inferred",
+    "raw_xml_sha256": "9bd9d2e70a37b25a92b48d48846da74800816f1af6c135fad731205305560f1b",
+    "permissions_xml": "<permissions><copyright-statement>Copyright © 2025 Pan, Peng, Jiang, Yang, Du and He</copyright-statement><license><license-p>This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12213426/fullTextXML"
+  },
+  {
+    "source_id": "PMC12093247",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "12ec85f6fc79b42733fb744957b6b97f25302a2394e67d26e79cd42d55388922",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 The Author(s). <italic>Thoracic Cancer</italic> published by John Wiley &amp; Sons Australia, Ltd.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12093247/fullTextXML"
+  },
+  {
+    "source_id": "PMC12603240",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "5576f367fe62aff53259b81737ca6bda20fdcb3e940dc467ea35ce38d174b33a",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025</copyright-statement><license><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603240/fullTextXML"
+  },
+  {
+    "source_id": "PMC11900531",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "bef92fdc9932cb510909b29cd2b414ec4207ab384f209acc49e77f9ac662e760",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 by the authors.</copyright-statement><license><license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11900531/fullTextXML"
+  },
+  {
+    "source_id": "PMC12631885",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "74655e97ac8d839f12e1ea37389ef72e25e9a7be8fd730c38a29fd01fe86e05d",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.niso.org/schemas/ali/1.0/\" xmlns:ns1=\"http://www.w3.org/1999/xlink\"><copyright-statement content-type=\"article-copyright\">© 2025 The Author(s). Advanced Science published by Wiley‐VCH GmbH</copyright-statement><license><ns0:license_ref specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type=\"uri\" ns1:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12631885/fullTextXML"
+  },
+  {
+    "source_id": "PMC12509346",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "ed36329fcb73019dca1b919520b109f7ee1e6dac2aa4ffa89dd313663531b603",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© The Author(s) 2025</copyright-statement><license><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">http://creativecommons.org/licenses/by/4.0/</ext-link>. The Creative Commons Public Domain Dedication waiver (<ext-link ns0:href=\"https://creativecommons.org/publicdomain/zero/1.0/\" ext-link-type=\"uri\">http://creativecommons.org/publicdomain/zero/1.0/</ext-link>) applies to the data made available in this article, unless otherwise stated in a credit line to the data.</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12509346/fullTextXML"
+  },
+  {
+    "source_id": "PMC11988377",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "eda521ee395fc4aff1f372acf3fc05f4ac9816dd9ae27b6c2a1d72398ead2895",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 by the authors.</copyright-statement><license><license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11988377/fullTextXML"
+  },
+  {
+    "source_id": "PMC12194035",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "6a6bbf5ab062329027eecab6648f3b0e4f5acb0736f39b65405f194c0657c607",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 by the authors.</copyright-statement><license><license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12194035/fullTextXML"
+  },
+  {
+    "source_id": "PMC12294663",
+    "status": "PASS",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_version": "URL-specified",
+    "raw_xml_sha256": "59249726ea800011182283fb4e43e0ad4490e92e26606ee346bde2e0a21a2666",
+    "permissions_xml": "<permissions xmlns:ns0=\"http://www.w3.org/1999/xlink\"><copyright-statement>© 2025 by the authors.</copyright-statement><license><license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ns0:href=\"https://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions>",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12294663/fullTextXML"
+  }
+]

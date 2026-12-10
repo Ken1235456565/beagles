@@ -1,0 +1,41 @@
+{
+  "methods": [
+    "bm25",
+    "dense",
+    "hybrid"
+  ],
+  "chunk_chars": 900,
+  "overlap_chars": 150,
+  "bm25": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "rrf_k": 60,
+  "top_k": 5,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "embedding_pooling": "CLS, L2 normalization",
+  "embedding_provider": "CPUExecutionProvider",
+  "embedding_threads": 2,
+  "selection_model": "SmolLM3-Q8_0.gguf",
+  "temperature": 0,
+  "seed": 7,
+  "max_tokens": 256,
+  "model_timeout_seconds": 20,
+  "repeats": 3,
+  "answer_methods": [
+    "bm25",
+    "hybrid"
+  ],
+  "budgets": {
+    "hybrid_test_recall_at_5": 0.8,
+    "hybrid_test_mrr": 0.55,
+    "exact_citation_match_rate": 1.0,
+    "delivered_schema_valid_rate": 1.0,
+    "hybrid_answer_target_hit_rate": 0.7,
+    "max_model_failure_rate": 0.05,
+    "max_e2e_p95_seconds": 30
+  },
+  "freeze_rule": "No test examples or outcomes used for prompt/threshold selection. No changes after dev or test outcomes; failed budgets retained.",
+  "human_supportiveness_audit": "Required separately; not replaced by exact quote or target-span checks"
+}

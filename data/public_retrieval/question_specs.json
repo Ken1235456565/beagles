@@ -1,0 +1,92 @@
+[
+  {"source_index":1,"questions":[
+    ["In the Chinese economic comparison of amivantamab-lazertinib and lazertinib against osimertinib, what time horizon and cycle length were modeled?","a Markov model"],
+    ["Which cost category dominated the sensitivity analysis for the Chinese amivantamab-lazertinib economic model?","drug acquisition costs"]]},
+  {"source_index":2,"questions":[
+    ["For chemotherapy-naive patients in CHRYSALIS cohort E after third-generation EGFR TKI progression, what were the dose-expansion primary endpoints?","the primary endpoints were safety and overall response rate"],
+    ["What investigator-assessed response rate did the 45-patient exploratory amivantamab-lazertinib cohort report?","overall response rate was 36%"]]},
+  {"source_index":3,"questions":[
+    ["Which uncommon EGFR alterations were described in the report of leptomeningeal disease responding to amivantamab monotherapy?","EGFR G719A and A289V mutations"],
+    ["In the amivantamab leptomeningeal disease case, how long was the response and when did intracranial disease resolve?","durable response over 19 months"]]},
+  {"source_index":4,"questions":[
+    ["Which amivantamab adverse reactions were attributed to MET inhibition in the management article?","peripheral edema and hypoalbuminemia"],
+    ["What kinds of evidence were used to summarize prevention and management recommendations for amivantamab adverse reactions?","published guidelines and the authors’ clinical experience"]]},
+  {"source_index":5,"questions":[
+    ["Which two alternative lazertinib regimens were simulated for GSTM1-null individuals?","160 mg once daily"],
+    ["In the GSTM1-guided lazertinib simulations, what was the predicted drug-expense reduction with alternate-day dosing?","reduce drug expenses up to 50%"]]},
+  {"source_index":6,"questions":[
+    ["How did osimertinib-resistant cells affect drug-naive cells in coculture and mouse coinjection experiments on the secretory program?","paracrine signals from OR cells enhanced"],
+    ["What early signaling change initiated EMT in the study of osimertinib-resistant-cell secretomes?","Osi rapidly increased TGF"]]},
+  {"source_index":7,"questions":[
+    ["How did CAMSAP3 overexpression change microtubules and drug sensitivity in osimertinib-resistant cells?","CAMSAP3 overexpression in resistant cells"],
+    ["Where was EGFR relocated after CAMSAP3 depletion in the microtubule-remodeling study?","EGFR translocation to the perinuclear"]]},
+  {"source_index":8,"questions":[
+    ["What was the sample size in the Tianjin retrospective anlotinib-plus-osimertinib gradual-progression study?","28 patients"],
+    ["What median progression-free survival was reported for combination therapy in the Tianjin gradual-progression cohort?","median PFS1 of 10.0 months"]]},
+  {"source_index":9,"questions":[
+    ["What change in left ventricular ejection fraction followed discontinuation and heart-failure therapy in the 91-year-old osimertinib case?","ejection fraction recovery to 60%"],
+    ["What did coronary angiography exclude in the case report of osimertinib-associated heart failure?","Coronary angiography excluded obstructive coronary disease"]]},
+  {"source_index":10,"questions":[
+    ["Which software was used to develop the population pharmacokinetic model from OSIBOOST data?","NONMEM 7.4.4"],
+    ["What geometric-mean-ratio acceptance interval defined equivalent exposure in the cobicistat-boosted osimertinib simulation?","acceptance range of 0.8"]]},
+  {"source_index":11,"questions":[
+    ["Which assay assessed MST1 palmitoylation in the BRD4-APT1 osimertinib-resistance study?","acyl resin-assisted capture"],
+    ["How did BRD4 inhibition affect YAP1-mediated APT1 transcription in resistant NSCLC cells?","Inhibition of BRD4 blocked YAP1-mediated APT1 transcription"]]},
+  {"source_index":12,"questions":[
+    ["Why can conventional PCR fail to identify the uncommon EGFR L861R alteration discussed in the two-case report?","undetectable using conventional polymerase chain reaction"],
+    ["Why was osimertinib discontinued in the second EGFR L861R case?","discontinued on Day 104"]]},
+  {"source_index":13,"questions":[
+    ["Which mass-spectrometry approach profiled the proteome and phosphoproteome of osimertinib drug-tolerant persisters?","data-independent acquisition mass spectrometry"],
+    ["What was the effect of inhibiting CDK1-mediated SAMHD1 activation on drug-tolerant persister cells?","inhibition of CDK1-mediated SAMHD1 activation"]]},
+  {"source_index":14,"questions":[
+    ["How many patients were included in the single-institution osimertinib rechallenge analysis, and what was the interval between courses?","Median interval between osimertinib treatments"],
+    ["What disease-control rate was reported after osimertinib retreatment following interim systemic therapy?","disease control rate of 53"]]},
+  {"source_index":15,"questions":[
+    ["Which protein did USP28 stabilize through deubiquitination in resistant H1975 cells?","USP28 stabilized SIRT1 by deubiquitination"],
+    ["What happened when USP28 was depleted in H1975/OSI xenograft models?","USP28 depletion sensitized H1975/OSI xenografts"]]},
+  {"source_index":16,"questions":[
+    ["How was exosomal LUCAT1 identified and validated in the hypoxia-induced resistance study?","LUCAT1 was identified via RNA-seq"],
+    ["Through which protein and downstream pathways did exosomal LUCAT1 promote osimertinib resistance?","preventing c-MET degradation and activating downstream"]]},
+  {"source_index":17,"questions":[
+    ["What was the cohort size and treatment setting in the translational study of PD-L1 expression and osimertinib survival?","317 patients"],
+    ["Which natural-killer-cell subset was enriched among patients with high PD-L1 expression?","CD56"]]},
+  {"source_index":18,"questions":[
+    ["Which two receptor kinases were blocked by AX-0085 in the osimertinib-resistance experiments?","blocked AXL and FGFR1 activation"],
+    ["What cellular behaviors were inhibited by AX-0085 beyond its effect on receptor activation?","cell proliferation, clonogenicity, and migration"]]},
+  {"source_index":19,"questions":[
+    ["How many osimertinib-treated patients were retrospectively analyzed in the renal-injury real-world study?","1138 patients"],
+    ["How many patients developed renal injury during follow-up in the large osimertinib renal-safety cohort?","215 (18.89%) patients"]]},
+  {"source_index":20,"questions":[
+    ["Which histological transformations were discussed in the overview of acquired osimertinib resistance?","squamous cell carcinoma, or small cell lung cancer"],
+    ["What is the stated scope of the article on osimertinib resistance from molecular mechanisms to therapeutic strategies?","This review summarizes the mechanisms"]]},
+  {"source_index":21,"questions":[
+    ["How large was the plasma-ctDNA cohort receiving second-line osimertinib for EGFR T790M-positive disease?","64 advanced NSCLC patients"],
+    ["Was plasma T790M abundance associated with response or survival in the genomic-features study?","Plasma T790M abundance was not associated"]]},
+  {"source_index":22,"questions":[
+    ["How many patients had paired ECG records in the Jilin University osimertinib electrocardiography study?","41 patients"],
+    ["Which ECG parameters did not change significantly after osimertinib in the Jilin University analysis?","heart rate, PR interval, and QRS duration"]]},
+  {"source_index":23,"questions":[
+    ["How were lazertinib dose groups defined during the first twelve weeks in the prospective observational cohort design?","160 and 240 mg groups"],
+    ["What primary endpoints were planned for the prospective lazertinib dose-modification cohort?","The primary endpoints are progression‐free survival"]]},
+  {"source_index":24,"questions":[
+    ["Which molecular partners are brought together by the circular RNA LMNB1 scaffold?","scaffold between fibroblast growth factor receptor 4"],
+    ["Which regulators were linked to m6A modification and reduced cLMNB1 expression in resistant lung adenocarcinoma?","METTL3 and YTHDF2"]]},
+  {"source_index":25,"questions":[
+    ["What operational definition of cardiotoxicity was used in the multicenter real-world osimertinib cardiac registry?","a composite of reduced ejection fraction"],
+    ["What was the range of time to cardiac-toxicity onset in the seventeen-patient registry?","1 to 28 months"]]},
+  {"source_index":26,"questions":[
+    ["Besides E3-dependent degradation, what pathway could the split-and-mix liposomal PROTAC use to degrade EGFR?","lysosome‐autophagy pathway"],
+    ["Which HDAC inhibitor was encapsulated in the liposomal GM-protac platform?","class I HDAC inhibitor MS‐275"]]},
+  {"source_index":27,"questions":[
+    ["How did PD-L1 influence phosphatase activity and c-MET phosphorylation in the MET-dependent resistance experiments?","suppressing PTP activity"],
+    ["In which xenograft group did MET amplification develop at osimertinib resistance?","MET amplification only developed in PD-L1 overexpression"]]},
+  {"source_index":28,"questions":[
+    ["Which EGFR kinase-domain mutation was given as an example of on-target osimertinib resistance in the strategies overview?","C797S"],
+    ["Which emerging treatment classes were surveyed in the strategies-to-overcome-osimertinib-resistance article?","fourth-generation TKIs, PROTACs, bispecific antibodies, and ADCs"]]},
+  {"source_index":29,"questions":[
+    ["Which survival distribution best fitted first-line overall survival in the osimertinib time-to-event modeling study?","The Weibull model"],
+    ["What first-line three- and five-year survival rates were predicted by the time-to-event models?","were 51% and 23%"]]},
+  {"source_index":30,"questions":[
+    ["Which diagnostic platforms were said to have different thresholds for MET-driven resistance?","fluorescence in situ hybridization"],
+    ["Which antibody-drug conjugate combined with osimertinib was discussed for c-MET-overexpressing resistant disease?","telisotuzumab vedotin"]]}
+]
