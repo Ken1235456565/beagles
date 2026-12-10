@@ -56,7 +56,6 @@ def main():
         'No threshold, prompt or configuration changed in response to test outcomes. Failed budgets are retained; no improvement claim is frozen.',
         'Loopback-only inference is verified by configuration and requests; physical network isolation is not established.',
         'Existing original five-page workbench and predictions remain intact; added pane is opt-in.',
-        'One newer local review ledger is rejected as incompatible with the public applicability enum; preserved byte-for-byte, no review decision applied.'
     ]
     a.out.mkdir(parents=True,exist_ok=True)
     (a.out/'metrics.json').write_text(json.dumps(out,indent=2))

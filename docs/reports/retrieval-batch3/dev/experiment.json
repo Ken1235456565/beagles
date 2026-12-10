@@ -1,0 +1,109 @@
+{
+  "created_at_utc": "2026-12-10T22:23:16.737755+00:00",
+  "split": "dev",
+  "repeats": 1,
+  "git_commit": "e707b849d90e059ca5c068ec65347a7f68b25fe6",
+  "git_status": "",
+  "source_hashes": {
+    "scripts/evaluate_retrieval.py": "0acbfbbf2d9b98d63a2eb49143afe5f4adfcd72419fe1187d0af54100109eb23",
+    "src/retrieval/__init__.py": "1adce1810db8cf4fce372540048eb36d0e04b74c9587b2f78480c30b7c58a151",
+    "src/retrieval/core.py": "d5b70bd3bf5575646173a4e6c0d5c1aca8514e4be3ea5135705270fa92df3247",
+    "src/retrieval/tools.py": "b54d4847be5ad7520b693b24b226670a462dd3de05fdcdbf2fc2b93c7c064137"
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.12.13",
+  "config": {
+    "methods": [
+      "bm25",
+      "dense",
+      "hybrid"
+    ],
+    "chunk_chars": 900,
+    "overlap_chars": 150,
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "rrf_k": 60,
+    "top_k": 5,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "embedding_pooling": "CLS, L2 normalization",
+    "embedding_provider": "CPUExecutionProvider",
+    "embedding_threads": 2,
+    "selection_model": "SmolLM3-Q8_0.gguf",
+    "temperature": 0,
+    "seed": 7,
+    "max_tokens": 256,
+    "model_timeout_seconds": 20,
+    "repeats": 3,
+    "answer_methods": [
+      "bm25",
+      "hybrid"
+    ],
+    "budgets": {
+      "hybrid_test_recall_at_5": 0.8,
+      "hybrid_test_mrr": 0.55,
+      "exact_citation_match_rate": 1.0,
+      "delivered_schema_valid_rate": 1.0,
+      "hybrid_answer_target_hit_rate": 0.7,
+      "max_model_failure_rate": 0.05,
+      "max_e2e_p95_seconds": 30
+    },
+    "freeze_rule": "No test examples or outcomes used for prompt/threshold selection. No changes after dev or test outcomes; failed budgets retained.",
+    "human_supportiveness_audit": "Required separately; not replaced by exact quote or target-span checks"
+  },
+  "freeze": {
+    "frozen_at_utc": "2026-12-10T22:22:10.810368+00:00",
+    "n_sources": 30,
+    "n_questions": 60,
+    "split_counts": {
+      "dev": 24,
+      "test": 36
+    },
+    "files": {
+      "corpus.jsonl": "bc0d1b71e3f3f5511a624400b7a54ac0115c8b8ba53c1f389973ddfd2f2b5547",
+      "questions.jsonl": "bbb425c239f10133ab1519d7de0887dd51dc4e093fa1d97775ca6c34e1e33bde",
+      "license_receipts.json": "9b195c0db2f8a64706634daa2da255a48e25c4f83d8923039ba0d52923751fdd",
+      "question_specs.json": "6b63535259a28c3168ee956d04b58b932b5515a73e52063109bf128d6eb19238",
+      "duplicate_audit.json": "6a0b4442d4548221e8ff6d66fe38ca19975fdc6e1a95918b69aaa8f567877ffe"
+    },
+    "config_sha256": "584ccd5382a28cb4223369d304267f574fa91ec9e722fcd447a583fc191ce450",
+    "publication_scope": "CC BY article abstracts only; full XML cached locally, only licence notices/hashes published",
+    "text_transform": "JATS abstract itertext; collapse whitespace; preserve Unicode/case/punctuation; no corrections or synthetic body text",
+    "selection_limitations": "Convenience sample of 30 abstracts, including preclinical/clinical/economic/review evidence. Bibliographic identity/near duplicates grouped; no exhaustive underlying-cohort linkage audit. Questions/targets agent-authored, not clinician judgments."
+  },
+  "answers_requested": true,
+  "model_manifest": {
+    "repo": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "mit",
+    "files": [
+      {
+        "path": "onnx/model.onnx",
+        "sha256": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+        "bytes": 133093490
+      },
+      {
+        "path": "tokenizer.json",
+        "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "bytes": 711396
+      },
+      {
+        "path": "tokenizer_config.json",
+        "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+        "bytes": 366
+      },
+      {
+        "path": "config.json",
+        "sha256": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+        "bytes": 743
+      },
+      {
+        "path": "README.md",
+        "sha256": "ddb964361a55c6e5dfca6361615854b260c9c960205d04c7520151aaa1d75837",
+        "bytes": 94783
+      }
+    ]
+  }
+}

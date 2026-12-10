@@ -1,0 +1,934 @@
+{
+  "executing_commit": "364cb93290bb1239b1d6d03715d8a38a99ea77e5",
+  "split": "test",
+  "unique_questions_per_run": 36,
+  "repeats": 3,
+  "config": {
+    "methods": [
+      "bm25",
+      "dense",
+      "hybrid"
+    ],
+    "chunk_chars": 900,
+    "overlap_chars": 150,
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "rrf_k": 60,
+    "top_k": 5,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "embedding_pooling": "CLS, L2 normalization",
+    "embedding_provider": "CPUExecutionProvider",
+    "embedding_threads": 2,
+    "selection_model": "SmolLM3-Q8_0.gguf",
+    "temperature": 0,
+    "seed": 7,
+    "max_tokens": 256,
+    "model_timeout_seconds": 20,
+    "repeats": 3,
+    "answer_methods": [
+      "bm25",
+      "hybrid"
+    ],
+    "budgets": {
+      "hybrid_test_recall_at_5": 0.8,
+      "hybrid_test_mrr": 0.55,
+      "exact_citation_match_rate": 1.0,
+      "delivered_schema_valid_rate": 1.0,
+      "hybrid_answer_target_hit_rate": 0.7,
+      "max_model_failure_rate": 0.05,
+      "max_e2e_p95_seconds": 30
+    },
+    "freeze_rule": "No test examples or outcomes used for prompt/threshold selection. No changes after dev or test outcomes; failed budgets retained.",
+    "human_supportiveness_audit": "Required separately; not replaced by exact quote or target-span checks"
+  },
+  "metrics": {
+    "retrieval/bm25": {
+      "recall_at_5": {
+        "per_run": [
+          {
+            "numerator": 33,
+            "denominator": 36
+          },
+          {
+            "numerator": 33,
+            "denominator": 36
+          },
+          {
+            "numerator": 33,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.9166666666666666,
+          0.9166666666666666,
+          0.9166666666666666
+        ],
+        "mean": 0.9166666666666666,
+        "min": 0.9166666666666666,
+        "max": 0.9166666666666666,
+        "sample_stddev": 0.0
+      },
+      "mrr": {
+        "per_run": [
+          {
+            "sum_reciprocal_rank": 26.833333333333332,
+            "denominator": 36
+          },
+          {
+            "sum_reciprocal_rank": 26.833333333333332,
+            "denominator": 36
+          },
+          {
+            "sum_reciprocal_rank": 26.833333333333332,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.7453703703703703,
+          0.7453703703703703,
+          0.7453703703703703
+        ],
+        "mean": 0.7453703703703703,
+        "min": 0.7453703703703703,
+        "max": 0.7453703703703703,
+        "sample_stddev": 0.0
+      },
+      "source_recall_at_5": {
+        "per_run": [
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "latency_seconds": {
+        "p50": {
+          "values": [
+            0.00047716638073325157,
+            0.0004924378590658307,
+            0.000501083442941308
+          ],
+          "mean": 0.0004902292275801301,
+          "min": 0.00047716638073325157,
+          "max": 0.000501083442941308,
+          "sample_stddev": 1.2110532851436868e-05
+        },
+        "p95": {
+          "values": [
+            0.0007237185491248965,
+            0.000759042042773217,
+            0.0006600520573556423
+          ],
+          "mean": 0.0007142708830845853,
+          "min": 0.0006600520573556423,
+          "max": 0.000759042042773217,
+          "sample_stddev": 5.0166703085311956e-05
+        }
+      },
+      "failures": [
+        0,
+        0,
+        0
+      ]
+    },
+    "retrieval/dense": {
+      "recall_at_5": {
+        "per_run": [
+          {
+            "numerator": 32,
+            "denominator": 36
+          },
+          {
+            "numerator": 32,
+            "denominator": 36
+          },
+          {
+            "numerator": 32,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.8888888888888888,
+          0.8888888888888888,
+          0.8888888888888888
+        ],
+        "mean": 0.8888888888888888,
+        "min": 0.8888888888888888,
+        "max": 0.8888888888888888,
+        "sample_stddev": 0.0
+      },
+      "mrr": {
+        "per_run": [
+          {
+            "sum_reciprocal_rank": 29.333333333333332,
+            "denominator": 36
+          },
+          {
+            "sum_reciprocal_rank": 29.333333333333332,
+            "denominator": 36
+          },
+          {
+            "sum_reciprocal_rank": 29.333333333333332,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.8148148148148148,
+          0.8148148148148148,
+          0.8148148148148148
+        ],
+        "mean": 0.8148148148148148,
+        "min": 0.8148148148148148,
+        "max": 0.8148148148148148,
+        "sample_stddev": 0.0
+      },
+      "source_recall_at_5": {
+        "per_run": [
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "latency_seconds": {
+        "p50": {
+          "values": [
+            0.01307583344168961,
+            0.012871083454228938,
+            0.014172854367643595
+          ],
+          "mean": 0.013373257087854048,
+          "min": 0.012871083454228938,
+          "max": 0.014172854367643595,
+          "sample_stddev": 0.0006999982119451584
+        },
+        "p95": {
+          "values": [
+            0.01753159350482747,
+            0.021826729003805667,
+            0.019737760827410966
+          ],
+          "mean": 0.019698694445348035,
+          "min": 0.01753159350482747,
+          "max": 0.021826729003805667,
+          "sample_stddev": 0.002147834229008675
+        }
+      },
+      "failures": [
+        0,
+        0,
+        0
+      ]
+    },
+    "retrieval/hybrid": {
+      "recall_at_5": {
+        "per_run": [
+          {
+            "numerator": 32,
+            "denominator": 36
+          },
+          {
+            "numerator": 32,
+            "denominator": 36
+          },
+          {
+            "numerator": 32,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.8888888888888888,
+          0.8888888888888888,
+          0.8888888888888888
+        ],
+        "mean": 0.8888888888888888,
+        "min": 0.8888888888888888,
+        "max": 0.8888888888888888,
+        "sample_stddev": 0.0
+      },
+      "mrr": {
+        "per_run": [
+          {
+            "sum_reciprocal_rank": 28.166666666666668,
+            "denominator": 36
+          },
+          {
+            "sum_reciprocal_rank": 28.166666666666668,
+            "denominator": 36
+          },
+          {
+            "sum_reciprocal_rank": 28.166666666666668,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.7824074074074074,
+          0.7824074074074074,
+          0.7824074074074074
+        ],
+        "mean": 0.7824074074074074,
+        "min": 0.7824074074074074,
+        "max": 0.7824074074074074,
+        "sample_stddev": 0.0
+      },
+      "source_recall_at_5": {
+        "per_run": [
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "latency_seconds": {
+        "p50": {
+          "values": [
+            0.013412396074272692,
+            0.013474312610924244,
+            0.014069249969907105
+          ],
+          "mean": 0.013651986218368014,
+          "min": 0.013412396074272692,
+          "max": 0.014069249969907105,
+          "sample_stddev": 0.00036268470210237445
+        },
+        "p95": {
+          "values": [
+            0.016396093531511724,
+            0.018430343770887703,
+            0.018702917092014104
+          ],
+          "mean": 0.017843118131471176,
+          "min": 0.016396093531511724,
+          "max": 0.018702917092014104,
+          "sample_stddev": 0.0012605491654486668
+        }
+      },
+      "failures": [
+        0,
+        0,
+        0
+      ]
+    },
+    "answer/bm25": {
+      "target_hit_rate": {
+        "per_run": [
+          {
+            "numerator": 25,
+            "denominator": 36
+          },
+          {
+            "numerator": 25,
+            "denominator": 36
+          },
+          {
+            "numerator": 25,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.6944444444444444,
+          0.6944444444444444,
+          0.6944444444444444
+        ],
+        "mean": 0.6944444444444444,
+        "min": 0.6944444444444444,
+        "max": 0.6944444444444444,
+        "sample_stddev": 0.0
+      },
+      "exact_citation_match": {
+        "per_run": [
+          {
+            "numerator": 69,
+            "denominator": 69
+          },
+          {
+            "numerator": 69,
+            "denominator": 69
+          },
+          {
+            "numerator": 69,
+            "denominator": 69
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "schema_valid": {
+        "per_run": [
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "model_output_schema_valid": {
+        "per_run": [
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "refused": {
+        "per_run": [
+          {
+            "numerator": 2,
+            "denominator": 36
+          },
+          {
+            "numerator": 2,
+            "denominator": 36
+          },
+          {
+            "numerator": 2,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.05555555555555555,
+          0.05555555555555555,
+          0.05555555555555555
+        ],
+        "mean": 0.05555555555555555,
+        "min": 0.05555555555555555,
+        "max": 0.05555555555555555,
+        "sample_stddev": 0.0
+      },
+      "no_evidence": {
+        "per_run": [
+          {
+            "numerator": 8,
+            "denominator": 36
+          },
+          {
+            "numerator": 8,
+            "denominator": 36
+          },
+          {
+            "numerator": 8,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.2222222222222222,
+          0.2222222222222222,
+          0.2222222222222222
+        ],
+        "mean": 0.2222222222222222,
+        "min": 0.2222222222222222,
+        "max": 0.2222222222222222,
+        "sample_stddev": 0.0
+      },
+      "failed_or_partial": {
+        "per_run": [
+          {
+            "numerator": 6,
+            "denominator": 36
+          },
+          {
+            "numerator": 6,
+            "denominator": 36
+          },
+          {
+            "numerator": 6,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "mean": 0.16666666666666666,
+        "min": 0.16666666666666666,
+        "max": 0.16666666666666666,
+        "sample_stddev": 0.0
+      },
+      "human_supportiveness_review": {
+        "per_run": [
+          {
+            "numerator": 0,
+            "denominator": 69,
+            "status": "NOT_PERFORMED"
+          },
+          {
+            "numerator": 0,
+            "denominator": 69,
+            "status": "NOT_PERFORMED"
+          },
+          {
+            "numerator": 0,
+            "denominator": 69,
+            "status": "NOT_PERFORMED"
+          }
+        ],
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_stddev": 0.0
+      },
+      "latency_seconds": {
+        "p50": {
+          "values": [
+            3.051871687406674,
+            3.456053646048531,
+            2.902165521052666
+          ],
+          "mean": 3.1366969515026235,
+          "min": 2.902165521052666,
+          "max": 3.456053646048531,
+          "sample_stddev": 0.2865213915653933
+        },
+        "p95": {
+          "values": [
+            3.758468832820654,
+            4.359580531017855,
+            3.451813332736492
+          ],
+          "mean": 3.8566208988583335,
+          "min": 3.451813332736492,
+          "max": 4.359580531017855,
+          "sample_stddev": 0.4617745040812642
+        }
+      },
+      "failures": [
+        6,
+        6,
+        6
+      ]
+    },
+    "answer/hybrid": {
+      "target_hit_rate": {
+        "per_run": [
+          {
+            "numerator": 26,
+            "denominator": 36
+          },
+          {
+            "numerator": 26,
+            "denominator": 36
+          },
+          {
+            "numerator": 26,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.7222222222222222,
+          0.7222222222222222,
+          0.7222222222222222
+        ],
+        "mean": 0.7222222222222222,
+        "min": 0.7222222222222222,
+        "max": 0.7222222222222222,
+        "sample_stddev": 0.0
+      },
+      "exact_citation_match": {
+        "per_run": [
+          {
+            "numerator": 72,
+            "denominator": 72
+          },
+          {
+            "numerator": 72,
+            "denominator": 72
+          },
+          {
+            "numerator": 72,
+            "denominator": 72
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "schema_valid": {
+        "per_run": [
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "model_output_schema_valid": {
+        "per_run": [
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          },
+          {
+            "numerator": 36,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "sample_stddev": 0.0
+      },
+      "refused": {
+        "per_run": [
+          {
+            "numerator": 2,
+            "denominator": 36
+          },
+          {
+            "numerator": 2,
+            "denominator": 36
+          },
+          {
+            "numerator": 2,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.05555555555555555,
+          0.05555555555555555,
+          0.05555555555555555
+        ],
+        "mean": 0.05555555555555555,
+        "min": 0.05555555555555555,
+        "max": 0.05555555555555555,
+        "sample_stddev": 0.0
+      },
+      "no_evidence": {
+        "per_run": [
+          {
+            "numerator": 6,
+            "denominator": 36
+          },
+          {
+            "numerator": 6,
+            "denominator": 36
+          },
+          {
+            "numerator": 6,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "mean": 0.16666666666666666,
+        "min": 0.16666666666666666,
+        "max": 0.16666666666666666,
+        "sample_stddev": 0.0
+      },
+      "failed_or_partial": {
+        "per_run": [
+          {
+            "numerator": 4,
+            "denominator": 36
+          },
+          {
+            "numerator": 4,
+            "denominator": 36
+          },
+          {
+            "numerator": 4,
+            "denominator": 36
+          }
+        ],
+        "values": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "mean": 0.1111111111111111,
+        "min": 0.1111111111111111,
+        "max": 0.1111111111111111,
+        "sample_stddev": 0.0
+      },
+      "human_supportiveness_review": {
+        "per_run": [
+          {
+            "numerator": 0,
+            "denominator": 72,
+            "status": "NOT_PERFORMED"
+          },
+          {
+            "numerator": 0,
+            "denominator": 72,
+            "status": "NOT_PERFORMED"
+          },
+          {
+            "numerator": 0,
+            "denominator": 72,
+            "status": "NOT_PERFORMED"
+          }
+        ],
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_stddev": 0.0
+      },
+      "latency_seconds": {
+        "p50": {
+          "values": [
+            2.11724883352872,
+            2.377812937484123,
+            1.998065541498363
+          ],
+          "mean": 2.1643757708370686,
+          "min": 1.998065541498363,
+          "max": 2.377812937484123,
+          "sample_stddev": 0.19421053615738806
+        },
+        "p95": {
+          "values": [
+            3.0343916980782524,
+            3.6366621452616528,
+            3.077139552158769
+          ],
+          "mean": 3.249397798499558,
+          "min": 3.0343916980782524,
+          "max": 3.6366621452616528,
+          "sample_stddev": 0.3360611558361457
+        }
+      },
+      "failures": [
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "budgets": [
+    {
+      "name": "hybrid_test_recall_at_5",
+      "threshold": 0.8,
+      "direction": "ge",
+      "values": [
+        0.8888888888888888,
+        0.8888888888888888,
+        0.8888888888888888
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "hybrid_test_mrr",
+      "threshold": 0.55,
+      "direction": "ge",
+      "values": [
+        0.7824074074074074,
+        0.7824074074074074,
+        0.7824074074074074
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "hybrid_answer_target_hit_rate",
+      "threshold": 0.7,
+      "direction": "ge",
+      "values": [
+        0.7222222222222222,
+        0.7222222222222222,
+        0.7222222222222222
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "exact_citation_match_rate",
+      "threshold": 1.0,
+      "direction": "ge",
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "delivered_schema_valid_rate",
+      "threshold": 1.0,
+      "direction": "ge",
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "max_model_failure_rate",
+      "threshold": 0.05,
+      "direction": "le",
+      "values": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "status": "FAIL"
+    },
+    {
+      "name": "max_e2e_p95_seconds",
+      "threshold": 30,
+      "values": [
+        3.0343916980782524,
+        3.6366621452616528,
+        3.077139552158769
+      ],
+      "status": "PASS"
+    }
+  ],
+  "raw_runs": [
+    "test/run-1/results.jsonl",
+    "test/run-2/results.jsonl",
+    "test/run-3/results.jsonl"
+  ],
+  "computational_budgets_passed": false,
+  "human_supportiveness_audit": {
+    "status": "BLOCKED",
+    "reviewed_citations": 0,
+    "reason": "No qualified human review supplied; exact quotations and agent-authored target spans do not replace supportiveness review."
+  },
+  "limitations": [
+    "Convenience sample: 30 CC BY abstracts, 24 development and 36 held-out questions; agent-authored target spans, no independent clinical gold standard.",
+    "All three test repeats use the same 36 questions; repeated exposures are not extra independent samples.",
+    "Source families and near duplicates are separated by supplied audit; underlying-cohort linkage is not exhaustive.",
+    "Partial source excerpts can match a target span without validating a clinical interpretation or applicability.",
+    "BM25 answer runs before hybrid for each question; shared server cache and fixed order confound latency comparisons. No speedup claim.",
+    "No threshold, prompt or configuration changed in response to test outcomes. Failed budgets are retained; no improvement claim is frozen.",
+    "Loopback-only inference is verified by configuration and requests; physical network isolation is not established.",
+    "Existing original five-page workbench and predictions remain intact; added pane is opt-in."
+  ]
+}

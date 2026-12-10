@@ -1,0 +1,488 @@
+{
+  "runs": [
+    {
+      "repeat": 1,
+      "n_sources": 30,
+      "n_passages": 80,
+      "index_build_seconds": 8.762273750035092,
+      "corpus_fingerprint": "a1aa4c300585932949ef19b0b5710af366b4fe1345f15a9980840ac8b6732622",
+      "metrics": {
+        "retrieval/bm25": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 33,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 26.833333333333332,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.00047716638073325157,
+            "p95": 0.0007237185491248965,
+            "min": 0.00034929183311760426,
+            "max": 0.0010939999483525753
+          }
+        },
+        "retrieval/dense": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 32,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 29.333333333333332,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.01307583344168961,
+            "p95": 0.01753159350482747,
+            "min": 0.01055070897564292,
+            "max": 0.019904542015865445
+          }
+        },
+        "retrieval/hybrid": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 32,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 28.166666666666668,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.013412396074272692,
+            "p95": 0.016396093531511724,
+            "min": 0.010640791850164533,
+            "max": 0.01778858294710517
+          }
+        },
+        "answer/bm25": {
+          "n_questions": 36,
+          "failures": 6,
+          "target_hit_rate": {
+            "numerator": 25,
+            "denominator": 36
+          },
+          "exact_citation_match": {
+            "numerator": 69,
+            "denominator": 69
+          },
+          "schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "model_output_schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "refused": {
+            "numerator": 2,
+            "denominator": 36
+          },
+          "no_evidence": {
+            "numerator": 8,
+            "denominator": 36
+          },
+          "failed_or_partial": {
+            "numerator": 6,
+            "denominator": 36
+          },
+          "human_supportiveness_review": {
+            "numerator": 0,
+            "denominator": 69,
+            "status": "NOT_PERFORMED"
+          },
+          "latency_seconds": {
+            "p50": 3.051871687406674,
+            "p95": 3.758468832820654,
+            "min": 2.6196849159896374,
+            "max": 4.311547040939331
+          }
+        },
+        "answer/hybrid": {
+          "n_questions": 36,
+          "failures": 4,
+          "target_hit_rate": {
+            "numerator": 26,
+            "denominator": 36
+          },
+          "exact_citation_match": {
+            "numerator": 72,
+            "denominator": 72
+          },
+          "schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "model_output_schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "refused": {
+            "numerator": 2,
+            "denominator": 36
+          },
+          "no_evidence": {
+            "numerator": 6,
+            "denominator": 36
+          },
+          "failed_or_partial": {
+            "numerator": 4,
+            "denominator": 36
+          },
+          "human_supportiveness_review": {
+            "numerator": 0,
+            "denominator": 72,
+            "status": "NOT_PERFORMED"
+          },
+          "latency_seconds": {
+            "p50": 2.11724883352872,
+            "p95": 3.0343916980782524,
+            "min": 0.7113724590744823,
+            "max": 3.1677812919951975
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "n_sources": 30,
+      "n_passages": 80,
+      "index_build_seconds": 8.515658957883716,
+      "corpus_fingerprint": "a1aa4c300585932949ef19b0b5710af366b4fe1345f15a9980840ac8b6732622",
+      "metrics": {
+        "retrieval/bm25": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 33,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 26.833333333333332,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.0004924378590658307,
+            "p95": 0.000759042042773217,
+            "min": 0.0003741669934242964,
+            "max": 0.0012679160572588444
+          }
+        },
+        "retrieval/dense": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 32,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 29.333333333333332,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.012871083454228938,
+            "p95": 0.021826729003805667,
+            "min": 0.010579416062682867,
+            "max": 0.04129499988630414
+          }
+        },
+        "retrieval/hybrid": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 32,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 28.166666666666668,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.013474312610924244,
+            "p95": 0.018430343770887703,
+            "min": 0.010813792003318667,
+            "max": 0.039616999914869666
+          }
+        },
+        "answer/bm25": {
+          "n_questions": 36,
+          "failures": 6,
+          "target_hit_rate": {
+            "numerator": 25,
+            "denominator": 36
+          },
+          "exact_citation_match": {
+            "numerator": 69,
+            "denominator": 69
+          },
+          "schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "model_output_schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "refused": {
+            "numerator": 2,
+            "denominator": 36
+          },
+          "no_evidence": {
+            "numerator": 8,
+            "denominator": 36
+          },
+          "failed_or_partial": {
+            "numerator": 6,
+            "denominator": 36
+          },
+          "human_supportiveness_review": {
+            "numerator": 0,
+            "denominator": 69,
+            "status": "NOT_PERFORMED"
+          },
+          "latency_seconds": {
+            "p50": 3.456053646048531,
+            "p95": 4.359580531017855,
+            "min": 2.666222000028938,
+            "max": 4.462214957922697
+          }
+        },
+        "answer/hybrid": {
+          "n_questions": 36,
+          "failures": 4,
+          "target_hit_rate": {
+            "numerator": 26,
+            "denominator": 36
+          },
+          "exact_citation_match": {
+            "numerator": 72,
+            "denominator": 72
+          },
+          "schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "model_output_schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "refused": {
+            "numerator": 2,
+            "denominator": 36
+          },
+          "no_evidence": {
+            "numerator": 6,
+            "denominator": 36
+          },
+          "failed_or_partial": {
+            "numerator": 4,
+            "denominator": 36
+          },
+          "human_supportiveness_review": {
+            "numerator": 0,
+            "denominator": 72,
+            "status": "NOT_PERFORMED"
+          },
+          "latency_seconds": {
+            "p50": 2.377812937484123,
+            "p95": 3.6366621452616528,
+            "min": 0.7925040840636939,
+            "max": 3.7627120420802385
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "n_sources": 30,
+      "n_passages": 80,
+      "index_build_seconds": 7.996023750165477,
+      "corpus_fingerprint": "a1aa4c300585932949ef19b0b5710af366b4fe1345f15a9980840ac8b6732622",
+      "metrics": {
+        "retrieval/bm25": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 33,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 26.833333333333332,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.000501083442941308,
+            "p95": 0.0006600520573556423,
+            "min": 0.0003777500241994858,
+            "max": 0.0011282921768724918
+          }
+        },
+        "retrieval/dense": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 32,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 29.333333333333332,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.014172854367643595,
+            "p95": 0.019737760827410966,
+            "min": 0.010651167016476393,
+            "max": 0.02661745809018612
+          }
+        },
+        "retrieval/hybrid": {
+          "n_questions": 36,
+          "failures": 0,
+          "recall_at_5": {
+            "numerator": 32,
+            "denominator": 36
+          },
+          "mrr": {
+            "sum_reciprocal_rank": 28.166666666666668,
+            "denominator": 36
+          },
+          "source_recall_at_5": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "latency_seconds": {
+            "p50": 0.014069249969907105,
+            "p95": 0.018702917092014104,
+            "min": 0.010604708222672343,
+            "max": 0.0337009581271559
+          }
+        },
+        "answer/bm25": {
+          "n_questions": 36,
+          "failures": 6,
+          "target_hit_rate": {
+            "numerator": 25,
+            "denominator": 36
+          },
+          "exact_citation_match": {
+            "numerator": 69,
+            "denominator": 69
+          },
+          "schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "model_output_schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "refused": {
+            "numerator": 2,
+            "denominator": 36
+          },
+          "no_evidence": {
+            "numerator": 8,
+            "denominator": 36
+          },
+          "failed_or_partial": {
+            "numerator": 6,
+            "denominator": 36
+          },
+          "human_supportiveness_review": {
+            "numerator": 0,
+            "denominator": 69,
+            "status": "NOT_PERFORMED"
+          },
+          "latency_seconds": {
+            "p50": 2.902165521052666,
+            "p95": 3.451813332736492,
+            "min": 2.195743292104453,
+            "max": 3.565301291877404
+          }
+        },
+        "answer/hybrid": {
+          "n_questions": 36,
+          "failures": 4,
+          "target_hit_rate": {
+            "numerator": 26,
+            "denominator": 36
+          },
+          "exact_citation_match": {
+            "numerator": 72,
+            "denominator": 72
+          },
+          "schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "model_output_schema_valid": {
+            "numerator": 36,
+            "denominator": 36
+          },
+          "refused": {
+            "numerator": 2,
+            "denominator": 36
+          },
+          "no_evidence": {
+            "numerator": 6,
+            "denominator": 36
+          },
+          "failed_or_partial": {
+            "numerator": 4,
+            "denominator": 36
+          },
+          "human_supportiveness_review": {
+            "numerator": 0,
+            "denominator": 72,
+            "status": "NOT_PERFORMED"
+          },
+          "latency_seconds": {
+            "p50": 1.998065541498363,
+            "p95": 3.077139552158769,
+            "min": 0.6899583339691162,
+            "max": 3.3576787498313934
+          }
+        }
+      }
+    }
+  ],
+  "note": "Every run reports separate denominators; repeated questions are not independent samples. No human supportiveness review performed."
+}

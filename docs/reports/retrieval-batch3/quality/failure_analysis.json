@@ -1,0 +1,461 @@
+{
+  "total_failed_question_attempts": 30,
+  "denominator_all_answer_attempts": 216,
+  "categories": {
+    "Invalid selected source IDs": 15,
+    "Missing read_source receipt": 15
+  },
+  "records": [
+    {
+      "run": "run-1",
+      "query_id": "Q06-2",
+      "method": "bm25",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12867136\", \"PMC12867136\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12867136:746-1537",
+        "PMC12830379:0-899",
+        "PMC11988377:745-1367",
+        "PMC12838157:748-1518",
+        "PMC12867136:0-896"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q06-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12867136\", \"PMC12830379\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12867136:746-1537",
+        "PMC12830379:0-899",
+        "PMC12867136:0-896",
+        "PMC12838157:748-1518",
+        "PMC11988377:745-1367"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q16-1",
+      "method": "bm25",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12559404\", \"PMC12559404\", \"PMC10579096\"]\n}",
+      "issued_ids": [
+        "PMC12559404:0-891",
+        "PMC12559404:743-1619",
+        "PMC10579096:754-1640",
+        "PMC12583488:757-1653",
+        "PMC12441534:0-895"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q20-1",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12713175\", \"PMC12294663\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12713175:747-1380",
+        "PMC12294663:0-892",
+        "PMC12713175:0-890",
+        "PMC12867136:746-1537",
+        "PMC12867136:0-896"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q24-2",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12603240:0-899\", \"PMC12603240:751-1270\", \"PMC12603240:0-896\"]\n}",
+      "issued_ids": [
+        "PMC12603240:0-899",
+        "PMC12603240:751-1270",
+        "PMC12559404:743-1619",
+        "PMC12867136:0-896",
+        "PMC12680480:749-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q27-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12509346\", \"PMC12294663\", \"PMC12294663\"]\n}",
+      "issued_ids": [
+        "PMC12509346:1503-1987",
+        "PMC12294663:0-892",
+        "PMC12294663:1496-2065",
+        "PMC12294663:751-1646",
+        "PMC11988377:745-1367"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q28-1",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\"decision\": \"select\", \"passage_ids\": [\"PMC11988377:0-891\", \"PMC11988377:745-1367\", \"PMC11988377:0-890\"]}",
+      "issued_ids": [
+        "PMC11988377:745-1367",
+        "PMC12713175:0-890",
+        "PMC11988377:0-891",
+        "PMC12294663:751-1646",
+        "PMC12680480:749-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q28-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC11988377\", \"PMC12713175\", \"PMC12713175\"]\n}",
+      "issued_ids": [
+        "PMC11988377:745-1367",
+        "PMC12713175:0-890",
+        "PMC12713175:747-1380",
+        "PMC11988377:0-891",
+        "PMC12294663:751-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q30-1",
+      "method": "hybrid",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12294663:751-1646\", \"PMC12294663:1496-2065\", \"PMC12294663:745-1367\"]\n}",
+      "issued_ids": [
+        "PMC12294663:751-1646",
+        "PMC12294663:0-892",
+        "PMC12294663:1496-2065",
+        "PMC11988377:745-1367",
+        "PMC12559404:743-1619"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-1",
+      "query_id": "Q30-2",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12294663\", \"PMC12406472\"]\n}",
+      "issued_ids": [
+        "PMC12294663:751-1646",
+        "PMC12509346:750-1647",
+        "PMC12294663:1496-2065",
+        "PMC12406472:0-899",
+        "PMC12406472:1505-1825"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q06-2",
+      "method": "bm25",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12867136\", \"PMC12867136\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12867136:746-1537",
+        "PMC12830379:0-899",
+        "PMC11988377:745-1367",
+        "PMC12838157:748-1518",
+        "PMC12867136:0-896"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q06-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12867136\", \"PMC12830379\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12867136:746-1537",
+        "PMC12830379:0-899",
+        "PMC12867136:0-896",
+        "PMC12838157:748-1518",
+        "PMC11988377:745-1367"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q16-1",
+      "method": "bm25",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12559404\", \"PMC12559404\", \"PMC10579096\"]\n}",
+      "issued_ids": [
+        "PMC12559404:0-891",
+        "PMC12559404:743-1619",
+        "PMC10579096:754-1640",
+        "PMC12583488:757-1653",
+        "PMC12441534:0-895"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q20-1",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12713175\", \"PMC12294663\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12713175:747-1380",
+        "PMC12294663:0-892",
+        "PMC12713175:0-890",
+        "PMC12867136:746-1537",
+        "PMC12867136:0-896"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q24-2",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12603240:0-899\", \"PMC12603240:751-1270\", \"PMC12603240:0-896\"]\n}",
+      "issued_ids": [
+        "PMC12603240:0-899",
+        "PMC12603240:751-1270",
+        "PMC12559404:743-1619",
+        "PMC12867136:0-896",
+        "PMC12680480:749-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q27-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12509346\", \"PMC12294663\", \"PMC12294663\"]\n}",
+      "issued_ids": [
+        "PMC12509346:1503-1987",
+        "PMC12294663:0-892",
+        "PMC12294663:1496-2065",
+        "PMC12294663:751-1646",
+        "PMC11988377:745-1367"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q28-1",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\"decision\": \"select\", \"passage_ids\": [\"PMC11988377:0-891\", \"PMC11988377:745-1367\", \"PMC11988377:0-890\"]}",
+      "issued_ids": [
+        "PMC11988377:745-1367",
+        "PMC12713175:0-890",
+        "PMC11988377:0-891",
+        "PMC12294663:751-1646",
+        "PMC12680480:749-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q28-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC11988377\", \"PMC12713175\", \"PMC12713175\"]\n}",
+      "issued_ids": [
+        "PMC11988377:745-1367",
+        "PMC12713175:0-890",
+        "PMC12713175:747-1380",
+        "PMC11988377:0-891",
+        "PMC12294663:751-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q30-1",
+      "method": "hybrid",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12294663:751-1646\", \"PMC12294663:1496-2065\", \"PMC12294663:745-1367\"]\n}",
+      "issued_ids": [
+        "PMC12294663:751-1646",
+        "PMC12294663:0-892",
+        "PMC12294663:1496-2065",
+        "PMC11988377:745-1367",
+        "PMC12559404:743-1619"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-2",
+      "query_id": "Q30-2",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12294663\", \"PMC12406472\"]\n}",
+      "issued_ids": [
+        "PMC12294663:751-1646",
+        "PMC12509346:750-1647",
+        "PMC12294663:1496-2065",
+        "PMC12406472:0-899",
+        "PMC12406472:1505-1825"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q06-2",
+      "method": "bm25",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12867136\", \"PMC12867136\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12867136:746-1537",
+        "PMC12830379:0-899",
+        "PMC11988377:745-1367",
+        "PMC12838157:748-1518",
+        "PMC12867136:0-896"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q06-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12867136\", \"PMC12830379\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12867136:746-1537",
+        "PMC12830379:0-899",
+        "PMC12867136:0-896",
+        "PMC12838157:748-1518",
+        "PMC11988377:745-1367"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q16-1",
+      "method": "bm25",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12559404\", \"PMC12559404\", \"PMC10579096\"]\n}",
+      "issued_ids": [
+        "PMC12559404:0-891",
+        "PMC12559404:743-1619",
+        "PMC10579096:754-1640",
+        "PMC12583488:757-1653",
+        "PMC12441534:0-895"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q20-1",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12713175\", \"PMC12294663\", \"PMC12867136\"]\n}",
+      "issued_ids": [
+        "PMC12713175:747-1380",
+        "PMC12294663:0-892",
+        "PMC12713175:0-890",
+        "PMC12867136:746-1537",
+        "PMC12867136:0-896"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q24-2",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12603240:0-899\", \"PMC12603240:751-1270\", \"PMC12603240:0-896\"]\n}",
+      "issued_ids": [
+        "PMC12603240:0-899",
+        "PMC12603240:751-1270",
+        "PMC12559404:743-1619",
+        "PMC12867136:0-896",
+        "PMC12680480:749-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q27-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12509346\", \"PMC12294663\", \"PMC12294663\"]\n}",
+      "issued_ids": [
+        "PMC12509346:1503-1987",
+        "PMC12294663:0-892",
+        "PMC12294663:1496-2065",
+        "PMC12294663:751-1646",
+        "PMC11988377:745-1367"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q28-1",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\"decision\": \"select\", \"passage_ids\": [\"PMC11988377:0-891\", \"PMC11988377:745-1367\", \"PMC11988377:0-890\"]}",
+      "issued_ids": [
+        "PMC11988377:745-1367",
+        "PMC12713175:0-890",
+        "PMC11988377:0-891",
+        "PMC12294663:751-1646",
+        "PMC12680480:749-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q28-2",
+      "method": "hybrid",
+      "error": "Invalid selected source IDs",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC11988377\", \"PMC12713175\", \"PMC12713175\"]\n}",
+      "issued_ids": [
+        "PMC11988377:745-1367",
+        "PMC12713175:0-890",
+        "PMC12713175:747-1380",
+        "PMC11988377:0-891",
+        "PMC12294663:751-1646"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q30-1",
+      "method": "hybrid",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12294663:751-1646\", \"PMC12294663:1496-2065\", \"PMC12294663:745-1367\"]\n}",
+      "issued_ids": [
+        "PMC12294663:751-1646",
+        "PMC12294663:0-892",
+        "PMC12294663:1496-2065",
+        "PMC11988377:745-1367",
+        "PMC12559404:743-1619"
+      ],
+      "accepted_citations": 0
+    },
+    {
+      "run": "run-3",
+      "query_id": "Q30-2",
+      "method": "bm25",
+      "error": "Missing read_source receipt",
+      "raw_model_content": "{\n  \"decision\": \"select\",\n  \"passage_ids\": [\"PMC12294663\", \"PMC12406472\"]\n}",
+      "issued_ids": [
+        "PMC12294663:751-1646",
+        "PMC12509346:750-1647",
+        "PMC12294663:1496-2065",
+        "PMC12406472:0-899",
+        "PMC12406472:1505-1825"
+      ],
+      "accepted_citations": 0
+    }
+  ],
+  "interpretation": "Valid JSON can still contain repeated/empty/unread passage IDs. These outputs were rejected and remain failures. No source or threshold was changed after test results."
+}

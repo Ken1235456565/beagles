@@ -113,3 +113,24 @@ Limit either collection to selected source IDs before searching; changing the
 question, selection, collection, prediction binding or ledger binding invalidates
 the displayed result. Authorized competition materials remain local and must
 never be published as part of the public corpus or quality logs.
+
+The original Streamlit entry point also discovers
+`src/app/pages/6_Evidence_retrieval.py` through native multipage navigation. The
+five existing tabs stay in the main workspace; the added evidence pane is a
+separate navigation choice. Its standalone entry remains useful for reproducing
+the public sample without competition assets.
+
+## Matching code, config and evidence
+
+`config/retrieval/release_manifest.json` hashes the additive source, configuration,
+public sample and result bundle. Run
+`.venv-retrieval/bin/python scripts/check/check_retrieval_release.py` to check
+those files and verify that the measured runtime source hashes are retained.
+The existing submission manifest continues to describe its original frozen
+package; it is not silently rebaselined for this extension.
+
+A blank human supportiveness queue can be prepared with
+`scripts/supportiveness_audit.py --experiment <saved-test-directory> --queue <new-jsonl-path>`.
+The validator rejects unfilled labels and altered source context. It validates
+structure and context only; a reviewer's identity, qualification and actual human
+work require separate attestation. It does not create human labels.
