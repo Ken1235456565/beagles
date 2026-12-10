@@ -86,6 +86,8 @@ def evaluate(args):
               'source_hashes':{str(p.relative_to(repo)):sha256(p.read_bytes()) for p in code_files},
               'platform':platform.platform(),'python':platform.python_version(),
               'config':config,'freeze':freeze,'answers_requested':args.answers,
+              'generation_model_manifest':json.loads((repo/'config/retrieval/generation_model.json').read_text()),
+              'selector_url':args.selector_url,
               'model_manifest':json.loads((Path(args.embedding_model)/'manifest.json').read_text())}
     (out/'experiment.json').write_text(json.dumps(metadata,indent=2))
     for repeat in range(1,args.repeats+1):

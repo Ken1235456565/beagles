@@ -98,3 +98,18 @@ Historical per-item prediction receipts and the review ledger stay separate from
 this retrieval session. Selecting a source does not amend an original prediction,
 approve a review, or provide medical signoff. The pane can export extracts for a
 human to inspect; it does not save an approval or run an external action.
+
+## Existing workspace adapter
+
+Choose **Verified local workspace** in the new pane to use the existing
+`inspect_run` provenance gate, authorized source bodies and frozen predictions.
+`BEAGLE_WORKSPACE_ITEMS` and `BEAGLE_WORKSPACE_PREDICTIONS` can select local
+repository paths. `BEAGLE_REVIEW_LEDGER` optionally points to a repository-local
+review ledger; only its hash and validated revision metadata are read. Neither
+the sources, predictions nor ledger are written. Missing inference results stay
+missing. An incompatible ledger is retained, explicitly rejected and never
+coerced into approval or applicability. Source inspection remains available.
+Limit either collection to selected source IDs before searching; changing the
+question, selection, collection, prediction binding or ledger binding invalidates
+the displayed result. Authorized competition materials remain local and must
+never be published as part of the public corpus or quality logs.
